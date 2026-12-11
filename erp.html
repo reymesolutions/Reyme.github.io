@@ -1,0 +1,1327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Reyme Intellix is an ERP for vendors and distributors: connected retailers, real-time inventory, smart reports and faster growth." />
+  <meta name="theme-color" content="#F36812" />
+  <title>Reyme Intellix ERP | Vendor to Distribution, Connected | Reyme Solutions</title>
+  <style>
+    :root {
+      --ink: #232830;
+      --charcoal-deep: #14181F;
+      --muted: #5C6675;
+      --orange: #F36812;
+      --orange-dark: #D95709;
+      --orange-light: #FF9442;
+      --orange-soft: #FFF2E8;
+      --line: #ECE7E2;
+      --paper: #FAF8F6;
+      --white: #FFFFFF;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: var(--white);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin: auto; }
+
+    /* Header & Brand */
+    .topbar {
+      height: 94px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+    }
+    .brand svg {
+      width: 116px;
+      height: 82px;
+      display: block;
+    }
+    .nav {
+      display: flex;
+      gap: 30px;
+      align-items: center;
+      color: #4A5462;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .nav a:hover { color: var(--orange); }
+    .nav-cta {
+      padding: 11px 18px;
+      border-radius: 9px;
+      background: var(--ink);
+      color: var(--white) !important;
+      transition: 0.2s;
+    }
+    .nav-cta:hover {
+      background: var(--orange);
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background: radial-gradient(ellipse at 82% 25%, #FFE7D6 0%, transparent 40%),
+                  linear-gradient(135deg, #FFF9F5 0%, #FFFFFF 58%, #FFF4EC 100%);
+      padding: 86px 0 96px;
+    }
+    .hero:before {
+      content: "";
+      position: absolute;
+      width: 460px;
+      height: 460px;
+      border: 1px solid #F7DFCE;
+      border-radius: 50%;
+      right: -120px;
+      top: -210px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 60px;
+      align-items: center;
+      position: relative;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 7px 14px;
+      border: 1px solid #F5D9C6;
+      background: var(--white);
+      border-radius: 30px;
+      color: var(--orange-dark);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1.1px;
+      text-transform: uppercase;
+    }
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--orange);
+      box-shadow: 0 0 0 3px #F3681226;
+    }
+    .hero h1 {
+      font-size: clamp(42px, 5.2vw, 66px);
+      line-height: 1.08;
+      letter-spacing: -2.8px;
+      margin: 24px 0 20px;
+      max-width: 650px;
+    }
+    .gradient-text {
+      background: linear-gradient(100deg, var(--orange), var(--orange-light));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .hero p {
+      font-size: 18px;
+      color: var(--muted);
+      max-width: 570px;
+      margin: 0 0 31px;
+    }
+    .actions {
+      display: flex;
+      gap: 13px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 14px 22px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 14px;
+      transition: 0.2s;
+    }
+    .btn-primary {
+      background: var(--orange);
+      color: var(--white);
+      box-shadow: 0 10px 22px #F3681238;
+    }
+    .btn-primary:hover {
+      background: var(--orange-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 26px #F368124A;
+    }
+    .btn-secondary {
+      background: var(--white);
+      border: 1px solid #E2DDD8;
+      color: var(--ink);
+    }
+    .btn-secondary:hover {
+      border-color: var(--orange);
+      color: var(--orange);
+    }
+    .hero-note {
+      font-size: 12px !important;
+      margin-top: 19px !important;
+      color: #848D99 !important;
+    }
+
+    /* Hero Brand Centerpiece */
+    .visual {
+      position: relative;
+      min-height: 410px;
+      display: grid;
+      place-items: center;
+    }
+    .orb {
+      width: 310px;
+      height: 310px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, #FFFFFF 0%, #FFF0E5 65%, #FFE2CE 100%);
+      position: absolute;
+      box-shadow: inset -18px -20px 55px #F368121F, 0 25px 70px #1E242B12;
+    }
+    .orbit {
+      position: absolute;
+      width: 395px;
+      height: 190px;
+      border: 1px solid #F3C4A4;
+      border-radius: 50%;
+      transform: rotate(-28deg);
+    }
+    .orbit.two {
+      transform: rotate(58deg);
+      width: 365px;
+      height: 220px;
+      border-color: #D5DAE0;
+    }
+    .core {
+      z-index: 2;
+      border-radius: 28px;
+      background: var(--white);
+      border: 1px solid #F3E2D6;
+      padding: 18px 24px 14px;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 22px 48px #1E242B1A, 0 8px 20px #F3681222;
+    }
+    .core svg {
+      width: 215px;
+      height: 152px;
+      display: block;
+    }
+    .float-card {
+      position: absolute;
+      z-index: 3;
+      background: var(--white);
+      border: 1px solid #EFEAE5;
+      border-radius: 13px;
+      padding: 12px 15px;
+      box-shadow: 0 12px 30px #1E242B12;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+    .float-card span {
+      display: block;
+      color: #7D8694;
+      font-size: 10px;
+      font-weight: 600;
+      margin-top: 2px;
+    }
+    .fc1 { top: 34px; left: -2px; border-left: 3px solid var(--orange); }
+    .fc2 { right: -10px; top: 100px; border-left: 3px solid var(--ink); }
+    .fc3 { bottom: 38px; left: 16px; border-left: 3px solid var(--ink); }
+    .fc4 { right: 6px; bottom: 24px; border-left: 3px solid var(--orange); }
+
+    /* Trust Strip */
+    .trust {
+      padding: 24px 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      text-align: center;
+      color: #7E8794;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      background: var(--white);
+    }
+    .trust strong {
+      color: var(--ink);
+      margin: 0 10px;
+      font-size: 13px;
+      letter-spacing: 0.4px;
+    }
+
+    /* Services */
+    section { padding: 88px 0; }
+    .section-head {
+      text-align: center;
+      max-width: 670px;
+      margin: 0 auto 44px;
+    }
+    .kicker {
+      font-size: 12px;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      font-weight: 800;
+      color: var(--orange);
+    }
+    h2 {
+      font-size: clamp(30px, 3.5vw, 43px);
+      line-height: 1.15;
+      letter-spacing: -1.5px;
+      margin: 12px 0 14px;
+    }
+    .section-head p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .services { background: var(--paper); }
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 17px;
+    }
+    .service-card {
+      background: var(--white);
+      border: 1px solid #EBE6E1;
+      border-radius: 17px;
+      padding: 25px 22px;
+      min-height: 245px;
+      transition: 0.22s;
+    }
+    .service-card:hover {
+      transform: translateY(-5px);
+      border-color: #F6C5A4;
+      box-shadow: 0 16px 35px #1E242B0E;
+    }
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background: var(--orange-soft);
+      color: var(--orange);
+      margin-bottom: 22px;
+    }
+    .service-icon svg {
+      width: 24px;
+      height: 24px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.9;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .service-card:nth-child(even) .service-icon {
+      background: #F1F3F5;
+      color: var(--ink);
+    }
+    .service-card h3 {
+      font-size: 18px;
+      margin: 0 0 9px;
+      letter-spacing: -0.3px;
+    }
+    .service-card p {
+      font-size: 13px;
+      color: #66707E;
+      margin: 0;
+      line-height: 1.7;
+    }
+
+    /* Approach */
+    .approach-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 70px;
+      align-items: center;
+    }
+    .approach-copy h2 { max-width: 440px; }
+    .approach-copy p { color: var(--muted); font-size: 16px; }
+    .points { display: grid; gap: 17px; margin-top: 27px; }
+    .point { display: flex; gap: 13px; align-items: flex-start; }
+    .check {
+      flex: 0 0 25px;
+      width: 25px;
+      height: 25px;
+      border-radius: 50%;
+      background: var(--orange-soft);
+      color: var(--orange);
+      display: grid;
+      place-items: center;
+      font-size: 14px;
+      font-weight: 900;
+    }
+    .point strong { display: block; font-size: 14px; }
+    .point span {
+      display: block;
+      color: #747E8C;
+      font-size: 13px;
+      margin-top: 3px;
+    }
+    .approach-panel {
+      background: linear-gradient(145deg, #1A1F26, #272E38);
+      color: var(--white);
+      border-radius: 22px;
+      padding: 36px;
+      position: relative;
+      overflow: hidden;
+      min-height: 330px;
+      box-shadow: 0 24px 50px #1E242B1F;
+    }
+    .approach-panel:after {
+      content: "";
+      position: absolute;
+      width: 260px;
+      height: 260px;
+      border: 1px solid #F3681233;
+      border-radius: 50%;
+      right: -70px;
+      bottom: -110px;
+      box-shadow: 0 0 0 35px #F3681212, 0 0 0 70px #FFFFFF06;
+    }
+    .panel-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--orange-light);
+      font-weight: 800;
+    }
+    .approach-panel h3 {
+      font-size: 29px;
+      line-height: 1.2;
+      letter-spacing: -0.8px;
+      max-width: 350px;
+      margin: 16px 0 28px;
+    }
+    .mini-stats {
+      display: flex;
+      gap: 32px;
+      position: relative;
+      z-index: 1;
+    }
+    .mini-stats strong {
+      display: block;
+      font-size: 24px;
+      color: var(--orange-light);
+    }
+    .mini-stats span {
+      color: #C3CBD6;
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    /* Contact & Footer */
+    .contact {
+      background: linear-gradient(120deg, #FFF4EC, #FFF9F5);
+      border-top: 1px solid var(--line);
+      padding: 72px 0;
+    }
+    .contact-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+    }
+    .contact h2 { margin: 0 0 10px; }
+    .contact p { margin: 0; color: var(--muted); }
+    .contact .btn { white-space: nowrap; }
+
+    .footer {
+      background: var(--charcoal-deep);
+      color: var(--white);
+      padding: 28px 0;
+    }
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .footer-logo-badge {
+      background: var(--white);
+      padding: 7px 14px 5px;
+      border-radius: 13px;
+      display: inline-flex;
+      align-items: center;
+    }
+    .footer-logo-badge svg {
+      width: 96px;
+      height: 68px;
+      display: block;
+    }
+    .footer small {
+      color: #9AA3B0;
+      font-size: 12px;
+    }
+    .footer a.email {
+      color: #FFE4D1;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .footer a.email:hover {
+      color: var(--orange-light);
+    }
+    .footer-right {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    /* ===== Reyme Intellix ERP page ===== */
+    .nav a.active { color: var(--orange); }
+    .product-badge {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-size: 13px; font-weight: 800; color: var(--ink);
+      margin-top: 18px;
+    }
+    .product-badge b {
+      font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase;
+      background: var(--ink); color: var(--white); padding: 5px 10px; border-radius: 7px;
+    }
+    .brand-name { color: var(--orange); }
+    .hero.erp-hero { padding: 70px 0 84px; }
+    .erp-hero .hero-grid { grid-template-columns: 1fr 1fr; gap: 46px; }
+    .erp-hero h1 { font-size: clamp(38px, 4.6vw, 58px); }
+
+    /* Mini live network in hero */
+    .hero-net {
+      background: var(--white);
+      border: 1px solid #F1E4DA;
+      border-radius: 22px;
+      box-shadow: 0 24px 55px #1E242B14, 0 8px 22px #F3681214;
+      padding: 18px 18px 10px;
+      position: relative;
+    }
+    .hero-net-top {
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 12px; font-weight: 800; padding: 0 4px 8px;
+    }
+    .live { display: inline-flex; align-items: center; gap: 7px; color: #1E9E5A; font-size: 11px; }
+    .live i { width: 8px; height: 8px; border-radius: 50%; background: #22B366; animation: blink 1.4s infinite; }
+    @keyframes blink { 50% { opacity: .25; } }
+    .hero-net svg { width: 100%; height: auto; display: block; }
+
+    /* Flow section */
+    .flow { background: var(--paper); }
+    .flow-board {
+      background: var(--white);
+      border: 1px solid #EBE6E1;
+      border-radius: 22px;
+      padding: 26px;
+      box-shadow: 0 16px 40px #1E242B0A;
+    }
+    .flow-board svg { width: 100%; height: auto; display: block; }
+    .legend {
+      display: flex; flex-wrap: wrap; gap: 18px; justify-content: center;
+      font-size: 12px; font-weight: 700; color: var(--muted); margin-top: 12px;
+    }
+    .legend span { display: inline-flex; align-items: center; gap: 7px; }
+    .legend i { width: 11px; height: 11px; border-radius: 50%; display: inline-block; }
+    .steps {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 22px;
+    }
+    .step {
+      border: 1px solid #EBE6E1; border-radius: 14px; padding: 16px;
+      background: var(--white); transition: .3s; cursor: pointer;
+    }
+    .step strong { display: block; font-size: 14px; margin: 6px 0 4px; }
+    .step span { font-size: 12.5px; color: #6B7583; line-height: 1.55; display: block; }
+    .step em {
+      font-style: normal; font-size: 11px; font-weight: 800; color: var(--orange);
+      letter-spacing: 1px;
+    }
+    .step.on {
+      border-color: var(--orange); background: var(--orange-soft);
+      box-shadow: 0 10px 24px #F3681222; transform: translateY(-3px);
+    }
+
+    /* SVG node styling */
+    .n-box { fill: #FFFFFF; stroke: #E4DED8; stroke-width: 1.4; }
+    .n-box.dark { fill: #1F252E; stroke: #1F252E; }
+    .n-title { font: 800 13px Inter, system-ui, sans-serif; fill: var(--ink); }
+    .n-sub { font: 600 10.5px Inter, system-ui, sans-serif; fill: #7D8694; }
+    .n-title.w { fill: #FFFFFF; }
+    .n-sub.w { fill: #FFC59B; }
+    .route { fill: none; stroke: #E6DED7; stroke-width: 2; }
+    .route.dash { stroke: #F3C4A4; stroke-dasharray: 5 7; animation: dash 1.2s linear infinite; }
+    @keyframes dash { to { stroke-dashoffset: -24; } }
+    .hub-ring { fill: none; stroke: var(--orange); opacity: .5; transform-origin: center; transform-box: fill-box; animation: ring 2.6s ease-out infinite; }
+    .hub-ring.r2 { animation-delay: 1.3s; }
+    @keyframes ring { from { transform: scale(.85); opacity: .55; } to { transform: scale(1.45); opacity: 0; } }
+    .hl .n-box:not(.dark) { stroke: var(--orange); stroke-width: 2.2; }
+    .node-g { transition: opacity .3s; }
+
+    /* Before / after */
+    .compare { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .compare-card { border-radius: 20px; padding: 30px; border: 1px solid #EBE6E1; }
+    .compare-card.before { background: #F7F7F8; }
+    .compare-card.after { background: linear-gradient(145deg, #1A1F26, #272E38); color: var(--white); border: 0; box-shadow: 0 24px 50px #1E242B1F; }
+    .compare-card h3 { margin: 6px 0 18px; font-size: 21px; letter-spacing: -.4px; }
+    .compare-card ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 13px; }
+    .compare-card li { display: flex; gap: 11px; font-size: 14px; line-height: 1.5; }
+    .compare-card li b {
+      flex: 0 0 22px; height: 22px; border-radius: 50%; display: grid; place-items: center;
+      font-size: 12px;
+    }
+    .before li b { background: #ECEDEF; color: #8A929D; }
+    .after li b { background: #F3681233; color: var(--orange-light); }
+    .after li { color: #E3E7EC; }
+    .after .panel-label { color: var(--orange-light); }
+
+    /* Modules */
+    .module-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .module-grid .service-card { min-height: 0; }
+
+    /* Inventory simulator */
+    .inv { background: var(--paper); }
+    .inv-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 54px; align-items: center; }
+    .inv-panel {
+      background: var(--white); border: 1px solid #EBE6E1; border-radius: 20px;
+      padding: 22px; box-shadow: 0 16px 40px #1E242B0C;
+    }
+    .panel-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+    .panel-head strong { font-size: 15px; }
+    .sample { font-size: 10px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: #8C95A1; background: #F1F3F5; padding: 4px 8px; border-radius: 6px; }
+    .sku { display: grid; grid-template-columns: 130px 1fr 74px; gap: 12px; align-items: center; padding: 9px 0; border-top: 1px solid #F2EEEA; font-size: 13px; }
+    .sku:first-of-type { border-top: 0; }
+    .sku-name { font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .sku-name small { display: block; font-weight: 600; color: #8A939F; font-size: 11px; }
+    .bar { position: relative; height: 12px; background: #F2EFEC; border-radius: 8px; overflow: visible; }
+    .bar .fill { height: 100%; border-radius: 8px; background: linear-gradient(90deg, #2A313C, #47505E); transition: width .8s ease, background .3s; }
+    .bar .fill.low { background: linear-gradient(90deg, var(--orange-dark), var(--orange-light)); }
+    .bar .reorder { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--orange); border-radius: 2px; }
+    .qty { text-align: right; font-weight: 800; font-variant-numeric: tabular-nums; }
+    .qty small { display: block; font-size: 10px; color: #8A939F; font-weight: 700; }
+    .alert-feed { margin-top: 14px; display: grid; gap: 8px; min-height: 92px; align-content: start; }
+    .alert {
+      font-size: 12px; font-weight: 600; padding: 9px 12px; border-radius: 10px;
+      background: var(--orange-soft); color: #9A3F06; border-left: 3px solid var(--orange);
+      animation: slideIn .4s ease;
+    }
+    .alert.ok { background: #EAF7F0; color: #16683D; border-left-color: #22B366; }
+    @keyframes slideIn { from { opacity: 0; transform: translateY(-6px); } }
+
+    /* Reports */
+    .rep-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 54px; align-items: center; }
+    .kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 16px; }
+    .kpi { background: var(--paper); border: 1px solid #EFEAE5; border-radius: 14px; padding: 14px; }
+    .kpi strong { display: block; font-size: 22px; letter-spacing: -.5px; font-variant-numeric: tabular-nums; }
+    .kpi strong span { font-size: inherit; color: inherit; font-weight: inherit; }
+    .kpi > span { font-size: 11px; color: #7D8694; font-weight: 700; }
+    .kpi .up { color: #1E9E5A; font-size: 11px; font-weight: 800; }
+    .tabs { display: flex; gap: 6px; background: #F3F1EF; padding: 4px; border-radius: 11px; margin-bottom: 14px; }
+    .tab {
+      flex: 1; border: 0; background: transparent; padding: 9px 8px; border-radius: 8px;
+      font: 700 12px Inter, system-ui, sans-serif; color: #5C6675; cursor: pointer;
+    }
+    .tab.on { background: var(--white); color: var(--ink); box-shadow: 0 2px 8px #1E242B14; }
+    .chart-row { display: grid; grid-template-columns: 128px 1fr 58px; gap: 10px; align-items: center; font-size: 12.5px; padding: 7px 0; }
+    .chart-row .lbl { font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .chart-row .track { height: 16px; background: #F4F1EE; border-radius: 6px; overflow: hidden; }
+    .chart-row .val { text-align: right; font-weight: 800; font-variant-numeric: tabular-nums; }
+    .chart-row .b { height: 100%; width: 0; border-radius: 6px; background: linear-gradient(90deg, var(--orange), var(--orange-light)); transition: width .9s cubic-bezier(.2,.8,.2,1); }
+    .chart-row .b.dark { background: linear-gradient(90deg, #2A313C, #5A6474); }
+    .insight { margin-top: 12px; font-size: 12.5px; background: var(--ink); color: #E8ECF1; border-radius: 12px; padding: 12px 14px; }
+    .insight b { color: var(--orange-light); }
+
+    /* Growth */
+    .growth-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .g-card { border: 1px solid #EBE6E1; border-radius: 18px; padding: 26px; background: var(--white); }
+    .g-card .num { font-size: 13px; font-weight: 900; color: var(--orange); letter-spacing: 1px; }
+    .g-card h3 { font-size: 18px; margin: 10px 0 8px; letter-spacing: -.3px; }
+    .g-card p { font-size: 13.5px; color: #66707E; margin: 0; }
+
+    /* Rollout */
+    .rollout .mini-stats { flex-wrap: wrap; gap: 26px 40px; }
+    .rollout .mini-stats div { max-width: 180px; }
+    .rollout .mini-stats span { display: block; font-size: 12px; line-height: 1.5; margin-top: 3px; }
+    .rollout .mini-stats b { display: block; font-size: 14px; color: #FFFFFF; margin-top: 4px; }
+
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.in { opacity: 1; transform: none; }
+
+    @media (max-width: 900px) {
+      .erp-hero .hero-grid, .inv-grid, .rep-grid { grid-template-columns: 1fr; gap: 34px; }
+      .steps { grid-template-columns: repeat(2, 1fr); }
+      .module-grid { grid-template-columns: repeat(2, 1fr); }
+      .growth-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 650px) {
+      .wrap { width: min(100% - 36px, 540px); }
+      .topbar { height: 82px; }
+      .brand svg { width: 100px; height: 70px; }
+      .nav { gap: 14px; }
+      .nav a:not(.nav-cta) { display: none; }
+      .nav-cta { padding: 9px 13px; font-size: 12px; }
+      section { padding: 62px 0; }
+      .hero.erp-hero { padding: 48px 0 60px; }
+      .erp-hero h1 { font-size: 38px; letter-spacing: -1.6px; }
+      .flow-board { padding: 12px; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+      .flow-board svg { min-width: 680px; }
+      .flow-board .legend { min-width: 0; }
+      .compare { grid-template-columns: 1fr; }
+      .module-grid { gap: 12px; }
+      .module-grid .service-card { padding: 18px 15px; }
+      .sku { grid-template-columns: 96px 1fr 62px; gap: 8px; }
+      .chart-row { grid-template-columns: 96px 1fr 50px; }
+      .kpi strong { font-size: 18px; }
+      .contact-inner { align-items: flex-start; flex-direction: column; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+      .footer-right { flex-direction: column; align-items: flex-start; gap: 8px; }
+    }
+    @media (max-width: 400px) {
+      .steps, .module-grid { grid-template-columns: 1fr; }
+      .kpis { grid-template-columns: 1fr 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *:before, *:after { animation: none !important; transition: none !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Reusable Reyme Solutions Vector Logo Definition -->
+  <svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <radialGradient id="reymeNodeGlow" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+        <stop offset="40%" stop-color="#FF9E44" stop-opacity="0.95"/>
+        <stop offset="100%" stop-color="#F36812" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="reymeOrangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#FF8E33"/>
+        <stop offset="55%" stop-color="#F36812"/>
+        <stop offset="100%" stop-color="#D44E06"/>
+      </linearGradient>
+      <g id="reyme-logo">
+        <!-- Left Charcoal Circuit Arc -->
+        <path d="M 105 44 L 84 52 L 56 76 L 46 98 L 38 134 L 46 170 L 56 192 L 84 216 L 105 224" fill="none" stroke="#2D343E" stroke-width="1.3"/>
+        <path d="M 56 76 L 52 112 L 38 134 L 52 156 L 56 192 M 38 134 L 54 134 M 46 98 L 64 102 M 46 170 L 64 166" fill="none" stroke="#2D343E" stroke-width="1.1"/>
+        <circle cx="84" cy="52" r="3.2" fill="#FFFFFF" stroke="#2D343E" stroke-width="1.7"/>
+        <circle cx="56" cy="76" r="3.2" fill="#FFFFFF" stroke="#2D343E" stroke-width="1.7"/>
+        <circle cx="46" cy="98" r="3.2" fill="#FFFFFF" stroke="#2D343E" stroke-width="1.7"/>
+        <circle cx="38" cy="134" r="3.4" fill="#FFFFFF" stroke="#2D343E" stroke-width="1.8"/>
+        <circle cx="46" cy="170" r="3.2" fill="#FFFFFF" stroke="#2D343E" stroke-width="1.7"/>
+        <circle cx="56" cy="192" r="3.2" fill="#FFFFFF" stroke="#2D343E" stroke-width="1.7"/>
+        <circle cx="84" cy="216" r="3.2" fill="#FFFFFF" stroke="#2D343E" stroke-width="1.7"/>
+
+        <!-- Right Orange Circuit Arc -->
+        <path d="M 295 44 L 316 52 L 344 76 L 354 98 L 362 134 L 354 170 L 344 192 L 316 216 L 295 224" fill="none" stroke="#F36812" stroke-width="1.3"/>
+        <path d="M 344 76 L 348 112 L 362 134 L 348 156 L 344 192 M 362 134 L 346 134 M 354 98 L 336 102 M 354 170 L 336 166" fill="none" stroke="#F36812" stroke-width="1.1"/>
+        <circle cx="316" cy="52" r="3.2" fill="#FFFFFF" stroke="#F36812" stroke-width="1.7"/>
+        <circle cx="344" cy="76" r="3.2" fill="#FFFFFF" stroke="#F36812" stroke-width="1.7"/>
+        <circle cx="354" cy="98" r="3.2" fill="#FFFFFF" stroke="#F36812" stroke-width="1.7"/>
+        <circle cx="362" cy="134" r="3.4" fill="#FFFFFF" stroke="#F36812" stroke-width="1.8"/>
+        <circle cx="354" cy="170" r="3.2" fill="#FFFFFF" stroke="#F36812" stroke-width="1.7"/>
+        <circle cx="344" cy="192" r="3.2" fill="#FFFFFF" stroke="#F36812" stroke-width="1.7"/>
+        <circle cx="316" cy="216" r="3.2" fill="#FFFFFF" stroke="#F36812" stroke-width="1.7"/>
+
+        <!-- Under-crossover Charcoal Facets (Top-Left to Bottom-Right) -->
+        <polygon points="162,62 198,102 152,108" fill="#2A313C"/>
+        <polygon points="168,134 198,102 222,134" fill="#1D222A"/>
+        <polygon points="168,134 222,134 198,166" fill="#262D38"/>
+        <polygon points="198,166 222,134 248,160" fill="#1E242D"/>
+        <polygon points="198,166 248,160 238,206" fill="#2C3440"/>
+        <polygon points="238,206 248,160 274,174" fill="#1D222A"/>
+        <polygon points="238,206 274,174 276,216" fill="#252C36"/>
+
+        <!-- Left Loop Faceted Low-Poly Charcoal Mesh -->
+        <polygon points="54,134 68,86 94,134" fill="#232933"/>
+        <polygon points="68,86 104,106 94,134" fill="#323B48"/>
+        <polygon points="68,86 92,62 104,106" fill="#29303B"/>
+        <polygon points="92,62 124,52 104,106" fill="#37404F"/>
+        <polygon points="124,52 126,94 104,106" fill="#222832"/>
+        <polygon points="124,52 162,62 126,94" fill="#2F3744"/>
+        <polygon points="162,62 152,108 126,94" fill="#1E232C"/>
+        <polygon points="54,134 94,134 68,182" fill="#1B2028"/>
+        <polygon points="68,182 94,134 104,162" fill="#29303C"/>
+        <polygon points="68,182 104,162 92,206" fill="#212731"/>
+        <polygon points="92,206 104,162 126,174" fill="#2E3643"/>
+        <polygon points="92,206 126,174 124,216" fill="#1D222B"/>
+        <polygon points="124,216 126,174 152,160" fill="#282F3B"/>
+        <polygon points="124,216 152,160 162,206" fill="#1F252E"/>
+        <polygon points="152,160 168,134 162,206" fill="#2C3441"/>
+
+        <!-- Diagonal Orange Ribbon & Right Loop Faceted Mesh -->
+        <polygon points="162,206 168,134 198,166" fill="#D95307"/>
+        <polygon points="168,134 198,102 198,166" fill="#F36812"/>
+        <polygon points="198,102 232,134 198,166" fill="#E35909"/>
+        <polygon points="198,102 238,62 232,134" fill="#FF8429"/>
+        <polygon points="232,134 238,62 248,108" fill="#F36812"/>
+        <polygon points="238,62 276,52 248,108" fill="#FF983D"/>
+        <polygon points="276,52 274,94 248,108" fill="#F56D16"/>
+        <polygon points="276,52 308,62 274,94" fill="#FF8E33"/>
+        <polygon points="308,62 332,86 274,94" fill="#FA761E"/>
+        <!-- Signature Dark Charcoal 3D Fold inside Right Loop -->
+        <polygon points="274,94 332,86 298,106" fill="#242A34"/>
+        <polygon points="298,106 332,86 306,134" fill="#1B2028"/>
+        <polygon points="306,134 332,86 322,156" fill="#2C3440"/>
+        <polygon points="296,162 306,134 322,156" fill="#1E242D"/>
+        <!-- Lower Right Bright Orange Facets -->
+        <polygon points="332,86 346,134 322,156" fill="#F36812"/>
+        <polygon points="346,134 332,182 322,156" fill="#E05507"/>
+        <polygon points="322,156 332,182 296,162" fill="#FF8326"/>
+        <polygon points="296,162 332,182 308,206" fill="#F36812"/>
+        <polygon points="296,162 308,206 274,174" fill="#D95307"/>
+        <polygon points="274,174 308,206 276,216" fill="#F77119"/>
+
+        <!-- Upward Stepped Growth Arrow inside Right Loop Hole -->
+        <path d="M 248 160 L 269 139 L 277 147 L 293 130" fill="none" stroke="#282E38" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <polygon points="299,123 285,126 296,137" fill="#282E38"/>
+
+        <!-- Constellation Network Lines & Glowing Star Nodes -->
+        <g stroke="#FFB36B" stroke-width="0.75" stroke-opacity="0.72" fill="none">
+          <path d="M 68 86 L 104 106 L 136 62 L 158 86 L 198 134 L 238 96 L 262 72 L 308 62"/>
+          <path d="M 94 134 L 126 94 L 152 108 L 198 134 L 232 134 L 274 174 L 318 182 L 346 134"/>
+          <path d="M 92 206 L 126 174 L 152 160 L 198 134"/>
+        </g>
+        <circle cx="84" cy="102" r="5" fill="url(#reymeNodeGlow)"/>
+        <circle cx="84" cy="102" r="1.7" fill="#FFF7EB"/>
+        <circle cx="136" cy="62" r="6" fill="url(#reymeNodeGlow)"/>
+        <circle cx="136" cy="62" r="2" fill="#FFFFFF"/>
+        <circle cx="158" cy="86" r="5.5" fill="url(#reymeNodeGlow)"/>
+        <circle cx="158" cy="86" r="1.8" fill="#FFF7EB"/>
+        <circle cx="198" cy="134" r="7" fill="url(#reymeNodeGlow)"/>
+        <circle cx="198" cy="134" r="2.2" fill="#FFFFFF"/>
+        <circle cx="238" cy="96" r="6" fill="url(#reymeNodeGlow)"/>
+        <circle cx="238" cy="96" r="2" fill="#FFFFFF"/>
+        <circle cx="262" cy="72" r="5" fill="url(#reymeNodeGlow)"/>
+        <circle cx="262" cy="72" r="1.7" fill="#FFF7EB"/>
+        <circle cx="318" cy="182" r="6" fill="url(#reymeNodeGlow)"/>
+        <circle cx="318" cy="182" r="2" fill="#FFFFFF"/>
+        <circle cx="274" cy="202" r="5" fill="url(#reymeNodeGlow)"/>
+        <circle cx="274" cy="202" r="1.7" fill="#FFF7EB"/>
+
+        <!-- Exact Reyme solutions Typography -->
+        <text x="200" y="253" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-weight="800" font-size="37" letter-spacing="-1.2" fill="#232830">Reyme</text>
+        <text x="200" y="276" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-weight="700" font-size="21" letter-spacing="0.2" fill="#F36812">solutions</text>
+      </g>
+    </defs>
+  </svg>
+
+  <header class="wrap topbar">
+    <a class="brand" href="index.html" aria-label="Reyme Solutions home">
+      <svg viewBox="28 38 344 245" role="img" aria-label="Reyme Solutions Logo">
+        <use href="#reyme-logo"/>
+      </svg>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html#services" class="active">Services</a>
+      <a href="index.html#about">Why Reyme</a>
+      <a class="nav-cta" href="mailto:info@reyme.in?subject=Reyme%20Intellix%20ERP%20Demo">Let's talk <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero erp-hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow"><span class="dot"></span> Reyme Intellix · ERP for distribution</div>
+          <h1>From vendor to retailer, <span class="gradient-text">all in one connected</span> system.</h1>
+          <p><strong>Reyme Intellix</strong> brings purchases, warehouse stock, retailer orders, billing and reports into one live platform. Distributors can see what's selling, what's running low and where the business can grow.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="mailto:info@reyme.in?subject=Reyme%20Intellix%20ERP%20Demo">Book a Reyme Intellix demo <span aria-hidden="true">→</span></a>
+            <a class="btn btn-secondary" href="#flow">See how it works</a>
+          </div>
+          <div class="product-badge"><b>Reyme Intellix</b> Built for vendors, distributors &amp; retail networks</div>
+        </div>
+
+        <div class="hero-net" aria-label="Live view of vendors, distributor and retailers connected through Reyme Intellix">
+          <div class="hero-net-top">
+            <span>Reyme Intellix · Network</span>
+            <span class="live"><i></i> Live</span>
+          </div>
+          <svg viewBox="0 0 460 300">
+            <defs>
+              <path id="h-v1" d="M70 70 C 150 70, 160 150, 230 150"/>
+              <path id="h-v2" d="M70 230 C 150 230, 160 150, 230 150"/>
+              <path id="h-r1" d="M230 150 C 300 150, 310 50, 390 50"/>
+              <path id="h-r2" d="M230 150 C 300 150, 320 120, 390 120"/>
+              <path id="h-r3" d="M230 150 C 300 150, 320 185, 390 185"/>
+              <path id="h-r4" d="M230 150 C 300 150, 310 252, 390 252"/>
+            </defs>
+            <use href="#h-v1" class="route dash"/><use href="#h-v2" class="route dash"/>
+            <use href="#h-r1" class="route"/><use href="#h-r2" class="route"/><use href="#h-r3" class="route"/><use href="#h-r4" class="route"/>
+
+            <!-- stock moving vendor -> hub -> retailers -->
+            <circle r="5" fill="#2A313C"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#h-v1"/></animateMotion></circle>
+            <circle r="5" fill="#2A313C"><animateMotion dur="2.6s" begin="1.2s" repeatCount="indefinite"><mpath href="#h-v2"/></animateMotion></circle>
+            <circle r="4.5" fill="#F36812"><animateMotion dur="2.2s" repeatCount="indefinite"><mpath href="#h-r1"/></animateMotion></circle>
+            <circle r="4.5" fill="#F36812"><animateMotion dur="2.2s" begin=".6s" repeatCount="indefinite"><mpath href="#h-r2"/></animateMotion></circle>
+            <circle r="4.5" fill="#F36812"><animateMotion dur="2.2s" begin="1.1s" repeatCount="indefinite"><mpath href="#h-r3"/></animateMotion></circle>
+            <circle r="4.5" fill="#F36812"><animateMotion dur="2.2s" begin="1.6s" repeatCount="indefinite"><mpath href="#h-r4"/></animateMotion></circle>
+            <!-- orders retailer -> hub -->
+            <circle r="3.5" fill="#22B366"><animateMotion dur="2.4s" begin=".3s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#h-r2"/></animateMotion></circle>
+            <circle r="3.5" fill="#22B366"><animateMotion dur="2.4s" begin="1.5s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#h-r4"/></animateMotion></circle>
+
+            <g><rect class="n-box" x="12" y="50" width="78" height="40" rx="10"/><text class="n-title" x="51" y="68" text-anchor="middle">Vendor</text><text class="n-sub" x="51" y="81" text-anchor="middle">Brand A</text></g>
+            <g><rect class="n-box" x="12" y="210" width="78" height="40" rx="10"/><text class="n-title" x="51" y="228" text-anchor="middle">Vendor</text><text class="n-sub" x="51" y="241" text-anchor="middle">Brand B</text></g>
+
+            <circle class="hub-ring" cx="230" cy="150" r="48" stroke-width="2"/>
+            <circle class="hub-ring r2" cx="230" cy="150" r="48" stroke-width="2"/>
+            <g><rect class="n-box dark" x="172" y="118" width="116" height="64" rx="14"/><text class="n-title w" x="230" y="146" text-anchor="middle">Distributor</text><text class="n-sub w" x="230" y="162" text-anchor="middle">Reyme Intellix ERP</text></g>
+
+            <g><rect class="n-box" x="378" y="34" width="72" height="32" rx="9"/><text class="n-title" x="414" y="54" text-anchor="middle" style="font-size:11px">Retailer 1</text></g>
+            <g><rect class="n-box" x="378" y="104" width="72" height="32" rx="9"/><text class="n-title" x="414" y="124" text-anchor="middle" style="font-size:11px">Retailer 2</text></g>
+            <g><rect class="n-box" x="378" y="169" width="72" height="32" rx="9"/><text class="n-title" x="414" y="189" text-anchor="middle" style="font-size:11px">Retailer 3</text></g>
+            <g><rect class="n-box" x="378" y="236" width="72" height="32" rx="9"/><text class="n-title" x="414" y="256" text-anchor="middle" style="font-size:11px">Retailer 4</text></g>
+          </svg>
+          <div class="legend" style="margin:4px 0 6px">
+            <span><i style="background:#2A313C"></i>Purchase stock</span>
+            <span><i style="background:#F36812"></i>Deliveries</span>
+            <span><i style="background:#22B366"></i>Retailer orders</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust">Reyme Intellix connects <strong>Vendors</strong> → <strong>Distributors</strong> → <strong>Retailers</strong></div>
+
+    <!-- FLOW -->
+    <section class="flow" id="flow">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="kicker">How Reyme Intellix works</div>
+          <h2>One flow from purchase order to payment.</h2>
+          <p>Every order, delivery and payment between vendors, your warehouse and your retailers is recorded in Reyme Intellix as it happens. Nothing gets lost in phone calls, WhatsApp messages or spreadsheets.</p>
+        </div>
+
+        <div class="flow-board reveal">
+          <svg viewBox="0 0 1000 400" id="flowSvg" role="img" aria-label="Animated flow: vendors supply the distributor warehouse, Reyme Intellix manages stock, orders, billing and reports, and goods are delivered to retailers">
+            <defs>
+              <path id="f-v1" d="M160 90 C 280 90, 300 200, 410 200"/>
+              <path id="f-v2" d="M160 200 L 410 200"/>
+              <path id="f-v3" d="M160 310 C 280 310, 300 200, 410 200"/>
+              <path id="f-r1" d="M590 200 C 700 200, 720 70, 840 70"/>
+              <path id="f-r2" d="M590 200 C 700 200, 720 160, 840 160"/>
+              <path id="f-r3" d="M590 200 C 700 200, 720 245, 840 245"/>
+              <path id="f-r4" d="M590 200 C 700 200, 720 335, 840 335"/>
+            </defs>
+
+            <text class="n-sub" x="90" y="30" text-anchor="middle" style="font-size:12px;font-weight:800;letter-spacing:1.5px">VENDORS</text>
+            <text class="n-sub" x="500" y="30" text-anchor="middle" style="font-size:12px;font-weight:800;letter-spacing:1.5px">DISTRIBUTOR</text>
+            <text class="n-sub" x="905" y="30" text-anchor="middle" style="font-size:12px;font-weight:800;letter-spacing:1.5px">RETAILERS</text>
+
+            <g class="seg seg-1">
+              <use href="#f-v1" class="route dash"/><use href="#f-v2" class="route dash"/><use href="#f-v3" class="route dash"/>
+            </g>
+            <g class="seg seg-3">
+              <use href="#f-r1" class="route"/><use href="#f-r2" class="route"/><use href="#f-r3" class="route"/><use href="#f-r4" class="route"/>
+            </g>
+
+            <!-- Stock in from vendors -->
+            <g fill="#2A313C">
+              <rect width="12" height="10" x="-6" y="-5" rx="2"><animateMotion dur="3s" repeatCount="indefinite"><mpath href="#f-v1"/></animateMotion></rect>
+              <rect width="12" height="10" x="-6" y="-5" rx="2"><animateMotion dur="3s" begin="1s" repeatCount="indefinite"><mpath href="#f-v2"/></animateMotion></rect>
+              <rect width="12" height="10" x="-6" y="-5" rx="2"><animateMotion dur="3s" begin="2s" repeatCount="indefinite"><mpath href="#f-v3"/></animateMotion></rect>
+            </g>
+            <!-- Deliveries out to retailers -->
+            <g fill="#F36812">
+              <rect width="12" height="10" x="-6" y="-5" rx="2"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#f-r1"/></animateMotion></rect>
+              <rect width="12" height="10" x="-6" y="-5" rx="2"><animateMotion dur="2.6s" begin=".65s" repeatCount="indefinite"><mpath href="#f-r2"/></animateMotion></rect>
+              <rect width="12" height="10" x="-6" y="-5" rx="2"><animateMotion dur="2.6s" begin="1.3s" repeatCount="indefinite"><mpath href="#f-r3"/></animateMotion></rect>
+              <rect width="12" height="10" x="-6" y="-5" rx="2"><animateMotion dur="2.6s" begin="1.95s" repeatCount="indefinite"><mpath href="#f-r4"/></animateMotion></rect>
+            </g>
+            <!-- Orders from retailers -->
+            <g fill="#22B366">
+              <circle r="5"><animateMotion dur="2.8s" begin=".4s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#f-r1"/></animateMotion></circle>
+              <circle r="5"><animateMotion dur="2.8s" begin="1.6s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#f-r3"/></animateMotion></circle>
+            </g>
+            <!-- Payments -->
+            <g>
+              <g><animateMotion dur="3.4s" begin="1s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#f-r2"/></animateMotion>
+                <circle r="9" fill="#FFFFFF" stroke="#2D7FF9" stroke-width="2"/><text x="0" y="4" text-anchor="middle" style="font:800 10px Inter,sans-serif;fill:#2D7FF9">₹</text></g>
+              <g><animateMotion dur="3.4s" begin="2.6s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#f-r4"/></animateMotion>
+                <circle r="9" fill="#FFFFFF" stroke="#2D7FF9" stroke-width="2"/><text x="0" y="4" text-anchor="middle" style="font:800 10px Inter,sans-serif;fill:#2D7FF9">₹</text></g>
+            </g>
+
+            <!-- Vendor nodes -->
+            <g class="node-g seg-1n">
+              <rect class="n-box" x="20" y="65" width="140" height="50" rx="12"/><text class="n-title" x="90" y="87" text-anchor="middle">Manufacturer A</text><text class="n-sub" x="90" y="102" text-anchor="middle">Purchase orders</text>
+              <rect class="n-box" x="20" y="175" width="140" height="50" rx="12"/><text class="n-title" x="90" y="197" text-anchor="middle">Manufacturer B</text><text class="n-sub" x="90" y="212" text-anchor="middle">GRN &amp; invoices</text>
+              <rect class="n-box" x="20" y="285" width="140" height="50" rx="12"/><text class="n-title" x="90" y="307" text-anchor="middle">Brand C</text><text class="n-sub" x="90" y="322" text-anchor="middle">Schemes &amp; rates</text>
+            </g>
+
+            <!-- Hub -->
+            <circle class="hub-ring" cx="500" cy="200" r="98" stroke-width="2"/>
+            <circle class="hub-ring r2" cx="500" cy="200" r="98" stroke-width="2"/>
+            <g class="node-g seg-2n">
+              <rect class="n-box dark" x="410" y="118" width="180" height="164" rx="20"/>
+              <text class="n-title w" x="500" y="148" text-anchor="middle" style="font-size:15px">Reyme Intellix</text>
+              <text class="n-sub w" x="500" y="164" text-anchor="middle">Distributor ERP</text>
+              <g style="font:700 11px Inter,sans-serif">
+                <rect x="426" y="178" width="70" height="24" rx="7" fill="#2E3643"/><text x="461" y="194" text-anchor="middle" fill="#E6EAF0">Inventory</text>
+                <rect x="504" y="178" width="70" height="24" rx="7" fill="#2E3643"/><text x="539" y="194" text-anchor="middle" fill="#E6EAF0">Orders</text>
+                <rect x="426" y="208" width="70" height="24" rx="7" fill="#2E3643"/><text x="461" y="224" text-anchor="middle" fill="#E6EAF0">Billing</text>
+                <rect x="504" y="208" width="70" height="24" rx="7" fill="#2E3643"/><text x="539" y="224" text-anchor="middle" fill="#E6EAF0">Dispatch</text>
+                <rect x="426" y="238" width="148" height="24" rx="7" fill="#F36812"/><text x="500" y="254" text-anchor="middle" fill="#FFFFFF">Reports &amp; insights</text>
+              </g>
+            </g>
+
+            <!-- Retailers -->
+            <g class="node-g seg-3n">
+              <rect class="n-box" x="840" y="48" width="134" height="44" rx="12"/><text class="n-title" x="907" y="69" text-anchor="middle">Kirana Store</text><text class="n-sub" x="907" y="83" text-anchor="middle">Mobile order app</text>
+              <rect class="n-box" x="840" y="138" width="134" height="44" rx="12"/><text class="n-title" x="907" y="159" text-anchor="middle">Supermarket</text><text class="n-sub" x="907" y="173" text-anchor="middle">Credit &amp; payments</text>
+              <rect class="n-box" x="840" y="223" width="134" height="44" rx="12"/><text class="n-title" x="907" y="244" text-anchor="middle">Medical Store</text><text class="n-sub" x="907" y="258" text-anchor="middle">Batch &amp; expiry</text>
+              <rect class="n-box" x="840" y="313" width="134" height="44" rx="12"/><text class="n-title" x="907" y="334" text-anchor="middle">Retail Chain</text><text class="n-sub" x="907" y="348" text-anchor="middle">Bulk &amp; schemes</text>
+            </g>
+          </svg>
+          <div class="legend">
+            <span><i style="background:#2A313C;border-radius:3px"></i>Stock from vendors</span>
+            <span><i style="background:#22B366"></i>Retailer orders</span>
+            <span><i style="background:#F36812;border-radius:3px"></i>Deliveries</span>
+            <span><i style="background:#fff;border:2px solid #2D7FF9"></i>Payments</span>
+          </div>
+        </div>
+
+        <div class="steps" id="steps">
+          <div class="step on" data-step="1"><em>STEP 01</em><strong>Buy smart from vendors</strong><span>Purchase orders are suggested from real sales. GRN and vendor bills are matched automatically.</span></div>
+          <div class="step" data-step="2"><em>STEP 02</em><strong>Stock lands in Intellix</strong><span>Warehouse stock, batches and expiry dates update the moment goods arrive.</span></div>
+          <div class="step" data-step="3"><em>STEP 03</em><strong>Retailers order &amp; receive</strong><span>Retailers and sales reps place orders from mobile. Invoices, e-way bills and dispatch routes are created instantly.</span></div>
+          <div class="step" data-step="4"><em>STEP 04</em><strong>Collect &amp; learn</strong><span>Payments, outstanding balances and sales reports roll up into one dashboard.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEFORE / AFTER -->
+    <section id="why">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="kicker">Why distributors switch</div>
+          <h2>Stop running the business on guesswork.</h2>
+          <p>Distribution margins are thin. Reyme Intellix removes the daily leaks: dead stock, missed orders, late payments and slow reporting.</p>
+        </div>
+        <div class="compare reveal">
+          <div class="compare-card before">
+            <div class="kicker" style="color:#8A929D">Without an ERP</div>
+            <h3>Scattered and manual</h3>
+            <ul>
+              <li><b>✕</b>Orders arrive by phone and WhatsApp and some get missed</li>
+              <li><b>✕</b>Nobody knows the real stock until a physical count</li>
+              <li><b>✕</b>Expired and slow-moving stock piles up unnoticed</li>
+              <li><b>✕</b>Retailer outstanding balances are tracked in notebooks</li>
+              <li><b>✕</b>Month-end reports take days to put together</li>
+            </ul>
+          </div>
+          <div class="compare-card after">
+            <div class="panel-label">With Reyme Intellix</div>
+            <h3>Connected and in control</h3>
+            <ul>
+              <li><b>✓</b>Every retailer order is captured digitally from app, rep or counter</li>
+              <li><b>✓</b>Live stock across warehouses, batches and godowns</li>
+              <li><b>✓</b>Expiry and slow-mover alerts appear before they become losses</li>
+              <li><b>✓</b>Credit limits, ageing and payment reminders are automatic</li>
+              <li><b>✓</b>Reports are ready in one click, any day of the month</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULES -->
+    <section class="services" id="modules">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="kicker">Inside Reyme Intellix</div>
+          <h2>Everything a distributor needs.<br>Nothing it doesn't.</h2>
+          <p>The modules work together, so data entered once flows through the whole business.</p>
+        </div>
+        <div class="module-grid reveal">
+          <article class="service-card">
+            <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M21 8 12 3 3 8v8l9 5 9-5V8Z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg></div>
+            <h3>Inventory &amp; Warehouse</h3>
+            <p>Multi-godown stock, batch and expiry, barcode scanning and auto reorder levels.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg></div>
+            <h3>Retailer Orders</h3>
+            <p>Mobile ordering for retailers and sales reps, with schemes, discounts and order tracking.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></div>
+            <h3>Purchase &amp; Vendors</h3>
+            <p>Smart purchase orders, GRN, vendor bills, rate contracts and purchase history.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg></div>
+            <h3>Billing &amp; GST</h3>
+            <p>GST invoices, e-invoicing, e-way bills, credit notes and returns in one place.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+            <h3>Dispatch &amp; Routes</h3>
+            <p>Beat and route planning, vehicle loading, delivery status and proof of delivery.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+            <h3>Collections &amp; Credit</h3>
+            <p>Credit limits, ageing reports, payment reminders and UPI collections.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-6"/></svg></div>
+            <h3>Reports &amp; Analytics</h3>
+            <p>Sales, margin, product and retailer performance on live dashboards.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M12 3 14.2 8.8 20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2L12 3Z"/></svg></div>
+            <h3>Intellix Insights</h3>
+            <p>Smart suggestions on what to stock, what to push and which retailers need attention.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INVENTORY LIVE -->
+    <section class="inv" id="inventory">
+      <div class="wrap inv-grid">
+        <div class="approach-copy reveal">
+          <div class="kicker">Inventory made easy</div>
+          <h2>Stock that manages itself.</h2>
+          <p>Reyme Intellix watches every SKU as it sells. When stock drops below its reorder level, Intellix flags it and drafts a purchase order to the right vendor. You stop running out of best-sellers and stop over-buying slow ones.</p>
+          <div class="points">
+            <div class="point"><div class="check">✓</div><div><strong>Auto reorder levels</strong><span>Based on real sales speed, not guesswork.</span></div></div>
+            <div class="point"><div class="check">✓</div><div><strong>Batch &amp; expiry tracking</strong><span>First-expiry-first-out picking and near-expiry alerts.</span></div></div>
+            <div class="point"><div class="check">✓</div><div><strong>Multi-godown view</strong><span>Transfer stock between locations in a few taps.</span></div></div>
+          </div>
+        </div>
+
+        <div class="inv-panel reveal" aria-label="Animated inventory demo">
+          <div class="panel-head">
+            <strong>Reyme Intellix · Live stock</strong>
+            <span class="sample">Demo data</span>
+          </div>
+          <div id="skuList"></div>
+          <div class="legend" style="justify-content:flex-start;margin-top:10px">
+            <span><i style="background:var(--orange);width:3px;height:12px;border-radius:2px"></i>Reorder level</span>
+            <span><i style="background:#2A313C"></i>Healthy</span>
+            <span><i style="background:var(--orange)"></i>Low stock</span>
+          </div>
+          <div class="alert-feed" id="alerts" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REPORTS -->
+    <section id="reports">
+      <div class="wrap rep-grid">
+        <div class="inv-panel reveal" aria-label="Sample Reyme Intellix reports dashboard">
+          <div class="panel-head">
+            <strong>Reyme Intellix · Reports</strong>
+            <span class="sample">Demo data</span>
+          </div>
+          <div class="kpis">
+            <div class="kpi"><strong>₹<span class="count" data-to="48.6" data-dec="1">0</span>L</strong><span>Sales this month</span><div class="up">▲ vs last month</div></div>
+            <div class="kpi"><strong><span class="count" data-to="312">0</span></strong><span>Active retailers</span><div class="up">▲ 18 new</div></div>
+            <div class="kpi"><strong><span class="count" data-to="96.4" data-dec="1">0</span>%</strong><span>Order fill rate</span><div class="up">▲ improving</div></div>
+          </div>
+          <div class="tabs" role="tablist">
+            <button class="tab on" data-tab="top" role="tab">Top sellers</button>
+            <button class="tab" data-tab="margin" role="tab">Best margin</button>
+            <button class="tab" data-tab="slow" role="tab">Slow movers</button>
+          </div>
+          <div id="chart"></div>
+          <div class="insight" id="insight"></div>
+        </div>
+
+        <div class="approach-copy reveal">
+          <div class="kicker">Reports that find opportunities</div>
+          <h2>Know which products truly grow your business.</h2>
+          <p>Reyme Intellix ranks every product by sales, margin and stock movement, so you can see what's worth pushing, what to drop and where money is stuck.</p>
+          <div class="points">
+            <div class="point"><div class="check">✓</div><div><strong>Find winning products</strong><span>Spot fast movers and high-margin SKUs to promote to retailers.</span></div></div>
+            <div class="point"><div class="check">✓</div><div><strong>Retailer performance</strong><span>See who's growing, who's slipping and who's overdue.</span></div></div>
+            <div class="point"><div class="check">✓</div><div><strong>One-click reports</strong><span>Sales, GST, stock, ageing and P&amp;L, ready to share or export.</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GROWTH -->
+    <section class="services" id="growth">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="kicker">How Reyme Intellix drives growth</div>
+          <h2>Better decisions. Bigger network.<br>Healthier cash flow.</h2>
+        </div>
+        <div class="growth-grid reveal">
+          <div class="g-card"><div class="num">01 · SELL MORE</div><h3>Reach more retailers</h3><p>Retailers order anytime from their phone, and reps cover more outlets per beat. More orders come in without adding staff.</p></div>
+          <div class="g-card"><div class="num">02 · SPEND LESS</div><h3>Less dead stock</h3><p>Buy what actually sells. Reorder suggestions and expiry alerts keep cash out of the warehouse and in the business.</p></div>
+          <div class="g-card"><div class="num">03 · COLLECT FASTER</div><h3>Stronger cash flow</h3><p>Credit limits, automatic reminders and UPI links shorten the time between delivery and payment.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROLLOUT -->
+    <section id="rollout">
+      <div class="wrap">
+        <div class="approach-panel rollout reveal">
+          <div class="panel-label">Going live with Reyme Intellix</div>
+          <h3>Set up around your business, not the other way round.</h3>
+          <div class="mini-stats">
+            <div><strong>01</strong><b>Understand</b><span>We map your vendors, products, retailers and current process.</span></div>
+            <div><strong>02</strong><b>Configure</b><span>Intellix is set up with your pricing, schemes, godowns and GST.</span></div>
+            <div><strong>03</strong><b>Migrate &amp; train</b><span>Your existing data is moved in, and your team and reps get hands-on training.</span></div>
+            <div><strong>04</strong><b>Grow</b><span>Go live with ongoing support, and add new modules as you scale.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-inner">
+        <div>
+          <div class="kicker">See Reyme Intellix in action</div>
+          <h2>Ready to connect your distribution network?</h2>
+          <p>Book a free walkthrough of Reyme Intellix with your own products and retailers.</p>
+        </div>
+        <a class="btn btn-primary" href="mailto:info@reyme.in?subject=Reyme%20Intellix%20ERP%20Demo%20Request">Request a Reyme Intellix demo <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="footer-logo-badge" href="index.html" aria-label="Reyme Solutions home">
+        <svg viewBox="28 38 344 245" role="img" aria-label="Reyme Solutions Logo">
+          <use href="#reyme-logo"/>
+        </svg>
+      </a>
+      <div class="footer-right">
+        <a class="email" href="mailto:info@reyme.in">info@reyme.in</a>
+        <small>© <span id="year"></span> Reyme Solutions. All rights reserved.</small>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    /* Scroll reveal + counters */
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        e.target.classList.add('in');
+        e.target.querySelectorAll('.count').forEach(countUp);
+        io.unobserve(e.target);
+      });
+    }, { threshold: 0.18 });
+    document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+
+    function countUp(el) {
+      if (el.dataset.done) return; el.dataset.done = 1;
+      var to = parseFloat(el.dataset.to), dec = +(el.dataset.dec || 0), t0 = null, dur = reduce ? 1 : 1400;
+      function f(t) {
+        if (!t0) t0 = t;
+        var p = Math.min(1, (t - t0) / dur), v = to * (1 - Math.pow(1 - p, 3));
+        el.textContent = v.toFixed(dec);
+        if (p < 1) requestAnimationFrame(f);
+      }
+      requestAnimationFrame(f);
+    }
+
+    /* Flow steps: auto-cycle + highlight */
+    var steps = document.querySelectorAll('.step'), cur = 1, timer;
+    var map = { 1: ['.seg-1n'], 2: ['.seg-2n'], 3: ['.seg-3n'], 4: ['.seg-2n', '.seg-3n'] };
+    function setStep(n) {
+      cur = n;
+      steps.forEach(function (s) { s.classList.toggle('on', +s.dataset.step === n); });
+      document.querySelectorAll('.node-g').forEach(function (g) { g.classList.remove('hl'); g.style.opacity = .45; });
+      map[n].forEach(function (sel) { var g = document.querySelector(sel); g.classList.add('hl'); g.style.opacity = 1; });
+    }
+    function cycle() { timer = setInterval(function () { setStep(cur % 4 + 1); }, 3200); }
+    steps.forEach(function (s) {
+      s.addEventListener('click', function () { clearInterval(timer); setStep(+s.dataset.step); cycle(); });
+    });
+    setStep(1); if (!reduce) cycle();
+
+    /* Inventory simulation (demo data) */
+    var skus = [
+      { n: 'Basmati Rice 5kg', c: 'Staples', q: 420, max: 600, r: 150, rate: 38 },
+      { n: 'Sunflower Oil 1L', c: 'Edible oil', q: 205, max: 500, r: 140, rate: 30 },
+      { n: 'Detergent 1kg', c: 'Home care', q: 150, max: 400, r: 110, rate: 22 },
+      { n: 'Biscuits Family Pk', c: 'Snacks', q: 520, max: 700, r: 160, rate: 45 },
+      { n: 'Toothpaste 150g', c: 'Personal care', q: 300, max: 450, r: 120, rate: 18 }
+    ];
+    var list = document.getElementById('skuList'), alerts = document.getElementById('alerts');
+    skus.forEach(function (s, i) {
+      var row = document.createElement('div'); row.className = 'sku';
+      row.innerHTML = '<div class="sku-name">' + s.n + '<small>' + s.c + '</small></div>' +
+        '<div class="bar"><div class="fill" id="f' + i + '"></div><div class="reorder" style="left:' + (s.r / s.max * 100) + '%"></div></div>' +
+        '<div class="qty"><span id="q' + i + '">' + s.q + '</span><small>units</small></div>';
+      list.appendChild(row);
+    });
+    function pushAlert(txt, ok) {
+      var a = document.createElement('div'); a.className = 'alert' + (ok ? ' ok' : ''); a.textContent = txt;
+      alerts.prepend(a); while (alerts.children.length > 3) alerts.lastChild.remove();
+    }
+    function renderInv() {
+      skus.forEach(function (s, i) {
+        var f = document.getElementById('f' + i);
+        f.style.width = (s.q / s.max * 100) + '%';
+        f.classList.toggle('low', s.q <= s.r);
+        document.getElementById('q' + i).textContent = s.q;
+      });
+    }
+    var poNo = 1041;
+    function tickInv() {
+      skus.forEach(function (s) {
+        if (s.pending) {
+          s.pending--;
+          if (!s.pending) { s.q = s.max - Math.round(Math.random() * 40); pushAlert('✓ Stock received: ' + s.n + ' restocked to ' + s.q + ' units', true); }
+          return;
+        }
+        s.q = Math.max(0, s.q - Math.round(s.rate * (0.6 + Math.random() * 0.8)));
+        if (s.q <= s.r && !s.flagged) {
+          s.flagged = true; s.pending = 3;
+          pushAlert('⚠ ' + s.n + ' below reorder level → PO-' + (poNo++) + ' drafted to vendor');
+        }
+        if (s.q > s.r) s.flagged = false;
+      });
+      renderInv();
+    }
+    renderInv();
+    pushAlert('Intellix is watching 5 SKUs across 2 godowns', true);
+    if (!reduce) setInterval(tickInv, 1600);
+
+    /* Reports tabs (demo data) */
+    var data = {
+      top: { dark: false, unit: 'k', rows: [['Biscuits Family Pk', 842], ['Basmati Rice 5kg', 731], ['Sunflower Oil 1L', 655], ['Toothpaste 150g', 418], ['Detergent 1kg', 362]],
+        tip: '<b>Insight:</b> Biscuits sell 2× faster in kirana stores. Push a retailer scheme in the eastern beat.' },
+      margin: { dark: false, unit: '%', rows: [['Toothpaste 150g', 18.4], ['Detergent 1kg', 16.1], ['Biscuits Family Pk', 12.7], ['Basmati Rice 5kg', 9.2], ['Sunflower Oil 1L', 6.8]],
+        tip: '<b>Insight:</b> Personal care earns the best margin. Bundle it with fast movers to lift profit per order.' },
+      slow: { dark: true, unit: 'd', rows: [['Floor Cleaner 2L', 74], ['Instant Soup Pack', 61], ['Hair Oil 500ml', 48], ['Green Tea 100s', 39], ['Room Freshener', 33]],
+        tip: '<b>Insight:</b> ₹2.1L is tied up in 5 slow SKUs (days of stock shown). Offer clearance schemes or return them to the vendor.' }
+    };
+    var chart = document.getElementById('chart'), insight = document.getElementById('insight');
+    function showTab(k) {
+      var d = data[k], max = Math.max.apply(null, d.rows.map(function (r) { return r[1]; }));
+      chart.innerHTML = d.rows.map(function (r) {
+        var v = d.unit === 'k' ? '₹' + r[1] + 'k' : r[1] + d.unit;
+        return '<div class="chart-row"><div class="lbl">' + r[0] + '</div><div class="track"><div class="b' + (d.dark ? ' dark' : '') + '" data-w="' + (r[1] / max * 100) + '"></div></div><div class="val">' + v + '</div></div>';
+      }).join('');
+      insight.innerHTML = d.tip;
+      requestAnimationFrame(function () { requestAnimationFrame(function () {
+        chart.querySelectorAll('.b').forEach(function (b) { b.style.width = b.dataset.w + '%'; });
+      }); });
+      document.querySelectorAll('.tab').forEach(function (t) { t.classList.toggle('on', t.dataset.tab === k); });
+    }
+    document.querySelectorAll('.tab').forEach(function (t) { t.addEventListener('click', function () { showTab(t.dataset.tab); }); });
+    showTab('top');
+  </script>
+</body>
+</html>

@@ -334,6 +334,16 @@
       margin: 0 0 9px;
       letter-spacing: -0.3px;
     }
+    a.service-card { display: block; cursor: pointer; }
+    .card-link {
+      display: inline-flex;
+      gap: 6px;
+      margin-top: 14px;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--orange);
+    }
+    a.service-card:hover .card-link { gap: 10px; }
     .service-card p {
       font-size: 13px;
       color: #66707E;
@@ -703,13 +713,14 @@
             <p>Elevate client connections and drive growth with lead management, sales pipelines, customer engagement and actionable insights.</p>
           </article>
 
-          <article class="service-card">
+          <a class="service-card" href="erp.html" aria-label="Explore Reyme Intellix ERP">
             <div class="service-icon">
               <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
             </div>
             <h3>ERP Solutions</h3>
             <p>Streamline operations and optimize efficiency with integrated systems for finance, inventory, people and reporting.</p>
-          </article>
+            <span class="card-link">Explore Reyme Intellix <span aria-hidden="true">→</span></span>
+          </a>
 
           <article class="service-card">
             <div class="service-icon">
