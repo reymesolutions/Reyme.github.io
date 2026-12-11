@@ -1,0 +1,1194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Reyme Fintech helps businesses collect faster with payment links and UPI, reconcile automatically, manage credit and see cash flow in real time." />
+  <meta name="theme-color" content="#F36812" />
+  <title>Reyme Fintech | Faster Payments, Clear Cash Flow | Reyme Solutions</title>
+  <style>
+    :root {
+      --ink: #232830;
+      --charcoal-deep: #14181F;
+      --muted: #5C6675;
+      --orange: #F36812;
+      --orange-dark: #D95709;
+      --orange-light: #FF9442;
+      --orange-soft: #FFF2E8;
+      --line: #ECE7E2;
+      --paper: #FAF8F6;
+      --white: #FFFFFF;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: var(--white);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin: auto; }
+
+    /* Header & Brand */
+    .topbar {
+      height: 94px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+    }
+    .brand svg {
+      width: 116px;
+      height: 82px;
+      display: block;
+    }
+    .nav {
+      display: flex;
+      gap: 30px;
+      align-items: center;
+      color: #4A5462;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .nav a:hover { color: var(--orange); }
+    .nav-cta {
+      padding: 11px 18px;
+      border-radius: 9px;
+      background: var(--ink);
+      color: var(--white) !important;
+      transition: 0.2s;
+    }
+    .nav-cta:hover {
+      background: var(--orange);
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background: radial-gradient(ellipse at 82% 25%, #FFE7D6 0%, transparent 40%),
+                  linear-gradient(135deg, #FFF9F5 0%, #FFFFFF 58%, #FFF4EC 100%);
+      padding: 86px 0 96px;
+    }
+    .hero:before {
+      content: "";
+      position: absolute;
+      width: 460px;
+      height: 460px;
+      border: 1px solid #F7DFCE;
+      border-radius: 50%;
+      right: -120px;
+      top: -210px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 60px;
+      align-items: center;
+      position: relative;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 7px 14px;
+      border: 1px solid #F5D9C6;
+      background: var(--white);
+      border-radius: 30px;
+      color: var(--orange-dark);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1.1px;
+      text-transform: uppercase;
+    }
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--orange);
+      box-shadow: 0 0 0 3px #F3681226;
+    }
+    .hero h1 {
+      font-size: clamp(42px, 5.2vw, 66px);
+      line-height: 1.08;
+      letter-spacing: -2.8px;
+      margin: 24px 0 20px;
+      max-width: 650px;
+    }
+    .gradient-text {
+      background: linear-gradient(100deg, var(--orange), var(--orange-light));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .hero p {
+      font-size: 18px;
+      color: var(--muted);
+      max-width: 570px;
+      margin: 0 0 31px;
+    }
+    .actions {
+      display: flex;
+      gap: 13px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 14px 22px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 14px;
+      transition: 0.2s;
+    }
+    .btn-primary {
+      background: var(--orange);
+      color: var(--white);
+      box-shadow: 0 10px 22px #F3681238;
+    }
+    .btn-primary:hover {
+      background: var(--orange-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 26px #F368124A;
+    }
+    .btn-secondary {
+      background: var(--white);
+      border: 1px solid #E2DDD8;
+      color: var(--ink);
+    }
+    .btn-secondary:hover {
+      border-color: var(--orange);
+      color: var(--orange);
+    }
+    .hero-note {
+      font-size: 12px !important;
+      margin-top: 19px !important;
+      color: #848D99 !important;
+    }
+
+    /* Hero Brand Centerpiece */
+    .visual {
+      position: relative;
+      min-height: 410px;
+      display: grid;
+      place-items: center;
+    }
+    .orb {
+      width: 310px;
+      height: 310px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, #FFFFFF 0%, #FFF0E5 65%, #FFE2CE 100%);
+      position: absolute;
+      box-shadow: inset -18px -20px 55px #F368121F, 0 25px 70px #1E242B12;
+    }
+    .orbit {
+      position: absolute;
+      width: 395px;
+      height: 190px;
+      border: 1px solid #F3C4A4;
+      border-radius: 50%;
+      transform: rotate(-28deg);
+    }
+    .orbit.two {
+      transform: rotate(58deg);
+      width: 365px;
+      height: 220px;
+      border-color: #D5DAE0;
+    }
+    .core {
+      z-index: 2;
+      border-radius: 28px;
+      background: var(--white);
+      border: 1px solid #F3E2D6;
+      padding: 18px 24px 14px;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 22px 48px #1E242B1A, 0 8px 20px #F3681222;
+    }
+    .core svg {
+      width: 215px;
+      height: 152px;
+      display: block;
+    }
+    .float-card {
+      position: absolute;
+      z-index: 3;
+      background: var(--white);
+      border: 1px solid #EFEAE5;
+      border-radius: 13px;
+      padding: 12px 15px;
+      box-shadow: 0 12px 30px #1E242B12;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+    .float-card span {
+      display: block;
+      color: #7D8694;
+      font-size: 10px;
+      font-weight: 600;
+      margin-top: 2px;
+    }
+    .fc1 { top: 34px; left: -2px; border-left: 3px solid var(--orange); }
+    .fc2 { right: -10px; top: 100px; border-left: 3px solid var(--ink); }
+    .fc3 { bottom: 38px; left: 16px; border-left: 3px solid var(--ink); }
+    .fc4 { right: 6px; bottom: 24px; border-left: 3px solid var(--orange); }
+
+    /* Trust Strip */
+    .trust {
+      padding: 24px 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      text-align: center;
+      color: #7E8794;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      background: var(--white);
+    }
+    .trust strong {
+      color: var(--ink);
+      margin: 0 10px;
+      font-size: 13px;
+      letter-spacing: 0.4px;
+    }
+
+    /* Services */
+    section { padding: 88px 0; }
+    .section-head {
+      text-align: center;
+      max-width: 670px;
+      margin: 0 auto 44px;
+    }
+    .kicker {
+      font-size: 12px;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      font-weight: 800;
+      color: var(--orange);
+    }
+    h2 {
+      font-size: clamp(30px, 3.5vw, 43px);
+      line-height: 1.15;
+      letter-spacing: -1.5px;
+      margin: 12px 0 14px;
+    }
+    .section-head p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .services { background: var(--paper); }
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 17px;
+    }
+    .service-card {
+      background: var(--white);
+      border: 1px solid #EBE6E1;
+      border-radius: 17px;
+      padding: 25px 22px;
+      min-height: 245px;
+      transition: 0.22s;
+    }
+    .service-card:hover {
+      transform: translateY(-5px);
+      border-color: #F6C5A4;
+      box-shadow: 0 16px 35px #1E242B0E;
+    }
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background: var(--orange-soft);
+      color: var(--orange);
+      margin-bottom: 22px;
+    }
+    .service-icon svg {
+      width: 24px;
+      height: 24px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.9;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .service-card:nth-child(even) .service-icon {
+      background: #F1F3F5;
+      color: var(--ink);
+    }
+    .service-card h3 {
+      font-size: 18px;
+      margin: 0 0 9px;
+      letter-spacing: -0.3px;
+    }
+    .service-card p {
+      font-size: 13px;
+      color: #66707E;
+      margin: 0;
+      line-height: 1.7;
+    }
+
+    /* Approach */
+    .approach-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 70px;
+      align-items: center;
+    }
+    .approach-copy h2 { max-width: 440px; }
+    .approach-copy p { color: var(--muted); font-size: 16px; }
+    .points { display: grid; gap: 17px; margin-top: 27px; }
+    .point { display: flex; gap: 13px; align-items: flex-start; }
+    .check {
+      flex: 0 0 25px;
+      width: 25px;
+      height: 25px;
+      border-radius: 50%;
+      background: var(--orange-soft);
+      color: var(--orange);
+      display: grid;
+      place-items: center;
+      font-size: 14px;
+      font-weight: 900;
+    }
+    .point strong { display: block; font-size: 14px; }
+    .point span {
+      display: block;
+      color: #747E8C;
+      font-size: 13px;
+      margin-top: 3px;
+    }
+    .approach-panel {
+      background: linear-gradient(145deg, #1A1F26, #272E38);
+      color: var(--white);
+      border-radius: 22px;
+      padding: 36px;
+      position: relative;
+      overflow: hidden;
+      min-height: 330px;
+      box-shadow: 0 24px 50px #1E242B1F;
+    }
+    .approach-panel:after {
+      content: "";
+      position: absolute;
+      width: 260px;
+      height: 260px;
+      border: 1px solid #F3681233;
+      border-radius: 50%;
+      right: -70px;
+      bottom: -110px;
+      box-shadow: 0 0 0 35px #F3681212, 0 0 0 70px #FFFFFF06;
+    }
+    .panel-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--orange-light);
+      font-weight: 800;
+    }
+    .approach-panel h3 {
+      font-size: 29px;
+      line-height: 1.2;
+      letter-spacing: -0.8px;
+      max-width: 350px;
+      margin: 16px 0 28px;
+    }
+    .mini-stats {
+      display: flex;
+      gap: 32px;
+      position: relative;
+      z-index: 1;
+    }
+    .mini-stats strong {
+      display: block;
+      font-size: 24px;
+      color: var(--orange-light);
+    }
+    .mini-stats span {
+      color: #C3CBD6;
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    /* Contact & Footer */
+    .contact {
+      background: linear-gradient(120deg, #FFF4EC, #FFF9F5);
+      border-top: 1px solid var(--line);
+      padding: 72px 0;
+    }
+    .contact-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+    }
+    .contact h2 { margin: 0 0 10px; }
+    .contact p { margin: 0; color: var(--muted); }
+    .contact .btn { white-space: nowrap; }
+
+    .footer {
+      background: var(--charcoal-deep);
+      color: var(--white);
+      padding: 28px 0;
+    }
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .footer-logo-badge {
+      background: var(--white);
+      padding: 7px 14px 5px;
+      border-radius: 13px;
+      display: inline-flex;
+      align-items: center;
+    }
+    .footer-logo-badge svg {
+      width: 96px;
+      height: 68px;
+      display: block;
+    }
+    .footer small {
+      color: #9AA3B0;
+      font-size: 12px;
+    }
+    .footer a.email {
+      color: #FFE4D1;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .footer a.email:hover {
+      color: var(--orange-light);
+    }
+    .footer-right {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    /* ===== Reyme Intellix ERP page ===== */
+    .nav a.active { color: var(--orange); }
+    .product-badge {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-size: 13px; font-weight: 800; color: var(--ink);
+      margin-top: 18px;
+    }
+    .product-badge b {
+      font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase;
+      background: var(--ink); color: var(--white); padding: 5px 10px; border-radius: 7px;
+    }
+    .brand-name { color: var(--orange); }
+    .hero.erp-hero { padding: 70px 0 84px; }
+    .erp-hero .hero-grid { grid-template-columns: 1fr 1fr; gap: 46px; }
+    .erp-hero h1 { font-size: clamp(38px, 4.6vw, 58px); }
+
+    /* Mini live network in hero */
+    .hero-net {
+      background: var(--white);
+      border: 1px solid #F1E4DA;
+      border-radius: 22px;
+      box-shadow: 0 24px 55px #1E242B14, 0 8px 22px #F3681214;
+      padding: 18px 18px 10px;
+      position: relative;
+    }
+    .hero-net-top {
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 12px; font-weight: 800; padding: 0 4px 8px;
+    }
+    .live { display: inline-flex; align-items: center; gap: 7px; color: #1E9E5A; font-size: 11px; }
+    .live i { width: 8px; height: 8px; border-radius: 50%; background: #22B366; animation: blink 1.4s infinite; }
+    @keyframes blink { 50% { opacity: .25; } }
+    .hero-net svg { width: 100%; height: auto; display: block; }
+
+    /* Flow section */
+    .flow { background: var(--paper); }
+    .flow-board {
+      background: var(--white);
+      border: 1px solid #EBE6E1;
+      border-radius: 22px;
+      padding: 26px;
+      box-shadow: 0 16px 40px #1E242B0A;
+    }
+    .flow-board svg { width: 100%; height: auto; display: block; }
+    .legend {
+      display: flex; flex-wrap: wrap; gap: 18px; justify-content: center;
+      font-size: 12px; font-weight: 700; color: var(--muted); margin-top: 12px;
+    }
+    .legend span { display: inline-flex; align-items: center; gap: 7px; }
+    .legend i { width: 11px; height: 11px; border-radius: 50%; display: inline-block; }
+    .steps {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 22px;
+    }
+    .step {
+      border: 1px solid #EBE6E1; border-radius: 14px; padding: 16px;
+      background: var(--white); transition: .3s; cursor: pointer;
+    }
+    .step strong { display: block; font-size: 14px; margin: 6px 0 4px; }
+    .step span { font-size: 12.5px; color: #6B7583; line-height: 1.55; display: block; }
+    .step em {
+      font-style: normal; font-size: 11px; font-weight: 800; color: var(--orange);
+      letter-spacing: 1px;
+    }
+    .step.on {
+      border-color: var(--orange); background: var(--orange-soft);
+      box-shadow: 0 10px 24px #F3681222; transform: translateY(-3px);
+    }
+
+    /* SVG node styling */
+    .n-box { fill: #FFFFFF; stroke: #E4DED8; stroke-width: 1.4; }
+    .n-box.dark { fill: #1F252E; stroke: #1F252E; }
+    .n-title { font: 800 13px Inter, system-ui, sans-serif; fill: var(--ink); }
+    .n-sub { font: 600 10.5px Inter, system-ui, sans-serif; fill: #7D8694; }
+    .n-title.w { fill: #FFFFFF; }
+    .n-sub.w { fill: #FFC59B; }
+    .route { fill: none; stroke: #E6DED7; stroke-width: 2; }
+    .route.dash { stroke: #F3C4A4; stroke-dasharray: 5 7; animation: dash 1.2s linear infinite; }
+    @keyframes dash { to { stroke-dashoffset: -24; } }
+    .hub-ring { fill: none; stroke: var(--orange); opacity: .5; transform-origin: center; transform-box: fill-box; animation: ring 2.6s ease-out infinite; }
+    .hub-ring.r2 { animation-delay: 1.3s; }
+    @keyframes ring { from { transform: scale(.85); opacity: .55; } to { transform: scale(1.45); opacity: 0; } }
+    .hl .n-box:not(.dark) { stroke: var(--orange); stroke-width: 2.2; }
+    .node-g { transition: opacity .3s; }
+
+    /* Before / after */
+    .compare { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .compare-card { border-radius: 20px; padding: 30px; border: 1px solid #EBE6E1; }
+    .compare-card.before { background: #F7F7F8; }
+    .compare-card.after { background: linear-gradient(145deg, #1A1F26, #272E38); color: var(--white); border: 0; box-shadow: 0 24px 50px #1E242B1F; }
+    .compare-card h3 { margin: 6px 0 18px; font-size: 21px; letter-spacing: -.4px; }
+    .compare-card ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 13px; }
+    .compare-card li { display: flex; gap: 11px; font-size: 14px; line-height: 1.5; }
+    .compare-card li b {
+      flex: 0 0 22px; height: 22px; border-radius: 50%; display: grid; place-items: center;
+      font-size: 12px;
+    }
+    .before li b { background: #ECEDEF; color: #8A929D; }
+    .after li b { background: #F3681233; color: var(--orange-light); }
+    .after li { color: #E3E7EC; }
+    .after .panel-label { color: var(--orange-light); }
+
+    /* Modules */
+    .module-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .module-grid .service-card { min-height: 0; }
+
+    /* Inventory simulator */
+    .inv { background: var(--paper); }
+    .inv-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 54px; align-items: center; }
+    .inv-panel {
+      background: var(--white); border: 1px solid #EBE6E1; border-radius: 20px;
+      padding: 22px; box-shadow: 0 16px 40px #1E242B0C;
+    }
+    .panel-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+    .panel-head strong { font-size: 15px; }
+    .sample { font-size: 10px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: #8C95A1; background: #F1F3F5; padding: 4px 8px; border-radius: 6px; }
+    .sku { display: grid; grid-template-columns: 130px 1fr 74px; gap: 12px; align-items: center; padding: 9px 0; border-top: 1px solid #F2EEEA; font-size: 13px; }
+    .sku:first-of-type { border-top: 0; }
+    .sku-name { font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .sku-name small { display: block; font-weight: 600; color: #8A939F; font-size: 11px; }
+    .bar { position: relative; height: 12px; background: #F2EFEC; border-radius: 8px; overflow: visible; }
+    .bar .fill { height: 100%; border-radius: 8px; background: linear-gradient(90deg, #2A313C, #47505E); transition: width .8s ease, background .3s; }
+    .bar .fill.low { background: linear-gradient(90deg, var(--orange-dark), var(--orange-light)); }
+    .bar .reorder { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--orange); border-radius: 2px; }
+    .qty { text-align: right; font-weight: 800; font-variant-numeric: tabular-nums; }
+    .qty small { display: block; font-size: 10px; color: #8A939F; font-weight: 700; }
+    .alert-feed { margin-top: 14px; display: grid; gap: 8px; min-height: 92px; align-content: start; }
+    .alert {
+      font-size: 12px; font-weight: 600; padding: 9px 12px; border-radius: 10px;
+      background: var(--orange-soft); color: #9A3F06; border-left: 3px solid var(--orange);
+      animation: slideIn .4s ease;
+    }
+    .alert.ok { background: #EAF7F0; color: #16683D; border-left-color: #22B366; }
+    @keyframes slideIn { from { opacity: 0; transform: translateY(-6px); } }
+
+    /* Reports */
+    .rep-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 54px; align-items: center; }
+    .kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 16px; }
+    .kpi { background: var(--paper); border: 1px solid #EFEAE5; border-radius: 14px; padding: 14px; }
+    .kpi strong { display: block; font-size: 22px; letter-spacing: -.5px; font-variant-numeric: tabular-nums; }
+    .kpi strong span { font-size: inherit; color: inherit; font-weight: inherit; }
+    .kpi > span { font-size: 11px; color: #7D8694; font-weight: 700; }
+    .kpi .up { color: #1E9E5A; font-size: 11px; font-weight: 800; }
+    .tabs { display: flex; gap: 6px; background: #F3F1EF; padding: 4px; border-radius: 11px; margin-bottom: 14px; }
+    .tab {
+      flex: 1; border: 0; background: transparent; padding: 9px 8px; border-radius: 8px;
+      font: 700 12px Inter, system-ui, sans-serif; color: #5C6675; cursor: pointer;
+    }
+    .tab.on { background: var(--white); color: var(--ink); box-shadow: 0 2px 8px #1E242B14; }
+    .chart-row { display: grid; grid-template-columns: 128px 1fr 58px; gap: 10px; align-items: center; font-size: 12.5px; padding: 7px 0; }
+    .chart-row .lbl { font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .chart-row .track { height: 16px; background: #F4F1EE; border-radius: 6px; overflow: hidden; }
+    .chart-row .val { text-align: right; font-weight: 800; font-variant-numeric: tabular-nums; }
+    .chart-row .b { height: 100%; width: 0; border-radius: 6px; background: linear-gradient(90deg, var(--orange), var(--orange-light)); transition: width .9s cubic-bezier(.2,.8,.2,1); }
+    .chart-row .b.dark { background: linear-gradient(90deg, #2A313C, #5A6474); }
+    .insight { margin-top: 12px; font-size: 12.5px; background: var(--ink); color: #E8ECF1; border-radius: 12px; padding: 12px 14px; }
+    .insight b { color: var(--orange-light); }
+
+    /* Growth */
+    .growth-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .g-card { border: 1px solid #EBE6E1; border-radius: 18px; padding: 26px; background: var(--white); }
+    .g-card .num { font-size: 13px; font-weight: 900; color: var(--orange); letter-spacing: 1px; }
+    .g-card h3 { font-size: 18px; margin: 10px 0 8px; letter-spacing: -.3px; }
+    .g-card p { font-size: 13.5px; color: #66707E; margin: 0; }
+
+    /* Rollout */
+    .rollout .mini-stats { flex-wrap: wrap; gap: 26px 40px; }
+    .rollout .mini-stats div { max-width: 180px; }
+    .rollout .mini-stats span { display: block; font-size: 12px; line-height: 1.5; margin-top: 3px; }
+    .rollout .mini-stats b { display: block; font-size: 14px; color: #FFFFFF; margin-top: 4px; }
+
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.in { opacity: 1; transform: none; }
+
+    @media (max-width: 900px) {
+      .erp-hero .hero-grid, .inv-grid, .rep-grid { grid-template-columns: 1fr; gap: 34px; }
+      .steps { grid-template-columns: repeat(2, 1fr); }
+      .module-grid { grid-template-columns: repeat(2, 1fr); }
+      .growth-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 650px) {
+      .wrap { width: min(100% - 36px, 540px); }
+      .topbar { height: 82px; }
+      .brand svg { width: 100px; height: 70px; }
+      .nav { gap: 14px; }
+      .nav a:not(.nav-cta) { display: none; }
+      .nav-cta { padding: 9px 13px; font-size: 12px; }
+      section { padding: 62px 0; }
+      .hero.erp-hero { padding: 48px 0 60px; }
+      .erp-hero h1 { font-size: 38px; letter-spacing: -1.6px; }
+      .flow-board { padding: 12px; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+      .flow-board svg { min-width: 680px; }
+      .flow-board .legend { min-width: 0; }
+      .compare { grid-template-columns: 1fr; }
+      .module-grid { gap: 12px; }
+      .module-grid .service-card { padding: 18px 15px; }
+      .sku { grid-template-columns: 96px 1fr 62px; gap: 8px; }
+      .chart-row { grid-template-columns: 96px 1fr 50px; }
+      .kpi strong { font-size: 18px; }
+      .contact-inner { align-items: flex-start; flex-direction: column; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+      .footer-right { flex-direction: column; align-items: flex-start; gap: 8px; }
+    }
+    @media (max-width: 400px) {
+      .steps, .module-grid { grid-template-columns: 1fr; }
+      .kpis { grid-template-columns: 1fr 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *:before, *:after { animation: none !important; transition: none !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+
+    /* Other solutions strip */
+    .others { background: var(--paper); }
+    .others-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .other {
+      display: flex; gap: 16px; align-items: center; background: var(--white); border: 1px solid #EBE6E1;
+      border-radius: 16px; padding: 20px; transition: .25s;
+    }
+    .other:hover { transform: translateY(-4px); border-color: #F6C5A4; box-shadow: 0 14px 30px #1E242B0E; }
+    .other .service-icon { margin: 0; flex: 0 0 48px; }
+    .other strong { display: block; font-size: 15px; }
+    .other span { display: block; font-size: 12.5px; color: #6B7583; }
+    .other em { font-style: normal; margin-left: auto; color: var(--orange); font-weight: 800; transition: transform .2s; }
+    .other:hover em { transform: translateX(4px); }
+    @media (max-width: 900px) { .others-grid { grid-template-columns: 1fr; } }
+
+    :root { --blue: #2D7FF9; --blue-soft: #EAF2FF; }
+    /* Payment lifecycle */
+    .life { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; position: relative; margin-bottom: 18px; }
+    .life:before { content: ""; position: absolute; left: 10%; right: 10%; top: 26px; height: 3px; background: #ECE6E0; border-radius: 3px; }
+    .life .prog { position: absolute; left: 10%; top: 26px; height: 3px; width: 0; background: linear-gradient(90deg, var(--blue), #6FA8FF); border-radius: 3px; transition: width .7s ease; }
+    .lstep { text-align: center; position: relative; z-index: 1; }
+    .lstep .ic { width: 54px; height: 54px; margin: 0 auto 8px; border-radius: 16px; background: #fff; border: 1px solid #E4DED8; display: grid; place-items: center; font-size: 20px; transition: .35s; }
+    .lstep strong { display: block; font-size: 12.5px; }
+    .lstep span { display: block; font-size: 11px; color: #7D8694; }
+    .lstep.on .ic { background: var(--blue); border-color: var(--blue); color: #fff; transform: scale(1.1); box-shadow: 0 10px 24px #2D7FF944; }
+    .lstep.done .ic { background: var(--blue-soft); border-color: #C8DCFF; }
+    .invoice { display: grid; grid-template-columns: 1fr auto; gap: 6px 16px; font-size: 13px; background: var(--paper); border: 1px solid #EFEAE5; border-radius: 14px; padding: 16px 18px; }
+    .invoice .st { font-weight: 800; padding: 3px 10px; border-radius: 20px; font-size: 11px; background: #FFF2E8; color: var(--orange-dark); transition: .3s; }
+    .invoice .st.paid { background: #EAF7F0; color: #16683D; }
+    .invoice .st.rec { background: var(--blue-soft); color: #1C5DC4; }
+    /* Live feed */
+    .feed { display: grid; gap: 8px; min-height: 260px; align-content: start; }
+    .tx { display: grid; grid-template-columns: 36px 1fr auto; gap: 12px; align-items: center; background: #fff; border: 1px solid #EFEAE5; border-radius: 12px; padding: 10px 12px; animation: pop .45s cubic-bezier(.2,.8,.2,1); }
+    .tx .m { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; font-size: 11px; font-weight: 800; color: #fff; }
+    .tx strong { display: block; font-size: 13px; }
+    .tx small { color: #8A939F; font-size: 11px; font-weight: 600; }
+    .tx b { font-size: 14px; color: #16683D; font-variant-numeric: tabular-nums; }
+    @keyframes pop { from { opacity: 0; transform: translateY(-8px) scale(.97); } }
+    .total-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; padding: 16px 18px; border-radius: 14px; background: linear-gradient(135deg, #1F2A3A, #2D7FF9); color: #fff; position: relative; overflow: hidden; }
+    .total-bar:after { content: ""; position: absolute; top: 0; bottom: 0; width: 60px; background: linear-gradient(90deg, transparent, #ffffff30, transparent); animation: sweep 3s infinite; }
+    @keyframes sweep { from { left: -70px; } to { left: 110%; } }
+    .total-bar span { font-size: 11px; letter-spacing: 1px; font-weight: 800; opacity: .8; text-transform: uppercase; }
+    .total-bar b { font-size: 24px; font-variant-numeric: tabular-nums; }
+    .chart-row .b.bl { background: linear-gradient(90deg, #2D7FF9, #6FA8FF); }
+    .fin-points .check { background: var(--blue-soft); color: var(--blue); }
+    @media (max-width: 650px) {
+      .life { grid-template-columns: repeat(5, 1fr); gap: 4px; }
+      .lstep .ic { width: 42px; height: 42px; font-size: 16px; border-radius: 12px; }
+      .life:before, .life .prog { top: 20px; }
+      .lstep strong { font-size: 10.5px; } .lstep span { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Reusable Reyme Solutions Vector Logo Definition -->
+  <svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <radialGradient id="reymeNodeGlow" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+        <stop offset="40%" stop-color="#FF9E44" stop-opacity="0.95"/>
+        <stop offset="100%" stop-color="#F36812" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="reymeOrangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#FF8E33"/>
+        <stop offset="55%" stop-color="#F36812"/>
+        <stop offset="100%" stop-color="#D44E06"/>
+      </linearGradient>
+      <g id="reyme-logo">
+        <!-- Left Charcoal Circuit Arc -->
+        <path d="M 105 44 L 84 52 L 56 76 L 46 98 L 38 134 L 46 170 L 56 192 L 84 216 L 105 224" fill="none" stroke="#2D343E" stroke-width="1.3"/>
+        <path d="M 56 76 L 52 112 L 38 134 L 52 156 L 56 192 M 38 134 L 54 134 M 46 98 L 64 102 M 46 170 L 64 166" fill="none" stroke="#2D343E" stroke-width="1.1"/>
+        <circle cx="84" cy="52" r="3.2" fill="#FFFFFF" stroke="#2D343E" stroke-width="1.7"/>
+        <circle cx="56" cy="76" r="3.2" fill="#FFFFFF" stroke="#2D343E" stroke-width="1.7"/>
+        <circle cx="46" cy="98" r="3.2" fill="#FFFFFF" stroke="#2D343E" stroke-width="1.7"/>
+        <circle cx="38" cy="134" r="3.4" fill="#FFFFFF" stroke="#2D343E" stroke-width="1.8"/>
+        <circle cx="46" cy="170" r="3.2" fill="#FFFFFF" stroke="#2D343E" stroke-width="1.7"/>
+        <circle cx="56" cy="192" r="3.2" fill="#FFFFFF" stroke="#2D343E" stroke-width="1.7"/>
+        <circle cx="84" cy="216" r="3.2" fill="#FFFFFF" stroke="#2D343E" stroke-width="1.7"/>
+
+        <!-- Right Orange Circuit Arc -->
+        <path d="M 295 44 L 316 52 L 344 76 L 354 98 L 362 134 L 354 170 L 344 192 L 316 216 L 295 224" fill="none" stroke="#F36812" stroke-width="1.3"/>
+        <path d="M 344 76 L 348 112 L 362 134 L 348 156 L 344 192 M 362 134 L 346 134 M 354 98 L 336 102 M 354 170 L 336 166" fill="none" stroke="#F36812" stroke-width="1.1"/>
+        <circle cx="316" cy="52" r="3.2" fill="#FFFFFF" stroke="#F36812" stroke-width="1.7"/>
+        <circle cx="344" cy="76" r="3.2" fill="#FFFFFF" stroke="#F36812" stroke-width="1.7"/>
+        <circle cx="354" cy="98" r="3.2" fill="#FFFFFF" stroke="#F36812" stroke-width="1.7"/>
+        <circle cx="362" cy="134" r="3.4" fill="#FFFFFF" stroke="#F36812" stroke-width="1.8"/>
+        <circle cx="354" cy="170" r="3.2" fill="#FFFFFF" stroke="#F36812" stroke-width="1.7"/>
+        <circle cx="344" cy="192" r="3.2" fill="#FFFFFF" stroke="#F36812" stroke-width="1.7"/>
+        <circle cx="316" cy="216" r="3.2" fill="#FFFFFF" stroke="#F36812" stroke-width="1.7"/>
+
+        <!-- Under-crossover Charcoal Facets (Top-Left to Bottom-Right) -->
+        <polygon points="162,62 198,102 152,108" fill="#2A313C"/>
+        <polygon points="168,134 198,102 222,134" fill="#1D222A"/>
+        <polygon points="168,134 222,134 198,166" fill="#262D38"/>
+        <polygon points="198,166 222,134 248,160" fill="#1E242D"/>
+        <polygon points="198,166 248,160 238,206" fill="#2C3440"/>
+        <polygon points="238,206 248,160 274,174" fill="#1D222A"/>
+        <polygon points="238,206 274,174 276,216" fill="#252C36"/>
+
+        <!-- Left Loop Faceted Low-Poly Charcoal Mesh -->
+        <polygon points="54,134 68,86 94,134" fill="#232933"/>
+        <polygon points="68,86 104,106 94,134" fill="#323B48"/>
+        <polygon points="68,86 92,62 104,106" fill="#29303B"/>
+        <polygon points="92,62 124,52 104,106" fill="#37404F"/>
+        <polygon points="124,52 126,94 104,106" fill="#222832"/>
+        <polygon points="124,52 162,62 126,94" fill="#2F3744"/>
+        <polygon points="162,62 152,108 126,94" fill="#1E232C"/>
+        <polygon points="54,134 94,134 68,182" fill="#1B2028"/>
+        <polygon points="68,182 94,134 104,162" fill="#29303C"/>
+        <polygon points="68,182 104,162 92,206" fill="#212731"/>
+        <polygon points="92,206 104,162 126,174" fill="#2E3643"/>
+        <polygon points="92,206 126,174 124,216" fill="#1D222B"/>
+        <polygon points="124,216 126,174 152,160" fill="#282F3B"/>
+        <polygon points="124,216 152,160 162,206" fill="#1F252E"/>
+        <polygon points="152,160 168,134 162,206" fill="#2C3441"/>
+
+        <!-- Diagonal Orange Ribbon & Right Loop Faceted Mesh -->
+        <polygon points="162,206 168,134 198,166" fill="#D95307"/>
+        <polygon points="168,134 198,102 198,166" fill="#F36812"/>
+        <polygon points="198,102 232,134 198,166" fill="#E35909"/>
+        <polygon points="198,102 238,62 232,134" fill="#FF8429"/>
+        <polygon points="232,134 238,62 248,108" fill="#F36812"/>
+        <polygon points="238,62 276,52 248,108" fill="#FF983D"/>
+        <polygon points="276,52 274,94 248,108" fill="#F56D16"/>
+        <polygon points="276,52 308,62 274,94" fill="#FF8E33"/>
+        <polygon points="308,62 332,86 274,94" fill="#FA761E"/>
+        <!-- Signature Dark Charcoal 3D Fold inside Right Loop -->
+        <polygon points="274,94 332,86 298,106" fill="#242A34"/>
+        <polygon points="298,106 332,86 306,134" fill="#1B2028"/>
+        <polygon points="306,134 332,86 322,156" fill="#2C3440"/>
+        <polygon points="296,162 306,134 322,156" fill="#1E242D"/>
+        <!-- Lower Right Bright Orange Facets -->
+        <polygon points="332,86 346,134 322,156" fill="#F36812"/>
+        <polygon points="346,134 332,182 322,156" fill="#E05507"/>
+        <polygon points="322,156 332,182 296,162" fill="#FF8326"/>
+        <polygon points="296,162 332,182 308,206" fill="#F36812"/>
+        <polygon points="296,162 308,206 274,174" fill="#D95307"/>
+        <polygon points="274,174 308,206 276,216" fill="#F77119"/>
+
+        <!-- Upward Stepped Growth Arrow inside Right Loop Hole -->
+        <path d="M 248 160 L 269 139 L 277 147 L 293 130" fill="none" stroke="#282E38" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <polygon points="299,123 285,126 296,137" fill="#282E38"/>
+
+        <!-- Constellation Network Lines & Glowing Star Nodes -->
+        <g stroke="#FFB36B" stroke-width="0.75" stroke-opacity="0.72" fill="none">
+          <path d="M 68 86 L 104 106 L 136 62 L 158 86 L 198 134 L 238 96 L 262 72 L 308 62"/>
+          <path d="M 94 134 L 126 94 L 152 108 L 198 134 L 232 134 L 274 174 L 318 182 L 346 134"/>
+          <path d="M 92 206 L 126 174 L 152 160 L 198 134"/>
+        </g>
+        <circle cx="84" cy="102" r="5" fill="url(#reymeNodeGlow)"/>
+        <circle cx="84" cy="102" r="1.7" fill="#FFF7EB"/>
+        <circle cx="136" cy="62" r="6" fill="url(#reymeNodeGlow)"/>
+        <circle cx="136" cy="62" r="2" fill="#FFFFFF"/>
+        <circle cx="158" cy="86" r="5.5" fill="url(#reymeNodeGlow)"/>
+        <circle cx="158" cy="86" r="1.8" fill="#FFF7EB"/>
+        <circle cx="198" cy="134" r="7" fill="url(#reymeNodeGlow)"/>
+        <circle cx="198" cy="134" r="2.2" fill="#FFFFFF"/>
+        <circle cx="238" cy="96" r="6" fill="url(#reymeNodeGlow)"/>
+        <circle cx="238" cy="96" r="2" fill="#FFFFFF"/>
+        <circle cx="262" cy="72" r="5" fill="url(#reymeNodeGlow)"/>
+        <circle cx="262" cy="72" r="1.7" fill="#FFF7EB"/>
+        <circle cx="318" cy="182" r="6" fill="url(#reymeNodeGlow)"/>
+        <circle cx="318" cy="182" r="2" fill="#FFFFFF"/>
+        <circle cx="274" cy="202" r="5" fill="url(#reymeNodeGlow)"/>
+        <circle cx="274" cy="202" r="1.7" fill="#FFF7EB"/>
+
+        <!-- Exact Reyme solutions Typography -->
+        <text x="200" y="253" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-weight="800" font-size="37" letter-spacing="-1.2" fill="#232830">Reyme</text>
+        <text x="200" y="276" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-weight="700" font-size="21" letter-spacing="0.2" fill="#F36812">solutions</text>
+      </g>
+    </defs>
+  </svg>
+
+  <header class="wrap topbar">
+    <a class="brand" href="index.html" aria-label="Reyme Solutions home">
+      <svg viewBox="28 38 344 245" role="img" aria-label="Reyme Solutions Logo">
+        <use href="#reyme-logo"/>
+      </svg>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html#services" class="active">Services</a>
+      <a href="index.html#about">Why Reyme</a>
+      <a class="nav-cta" href="mailto:info@reyme.in?subject=Reyme%20Fintech%20Demo">Let's talk <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero erp-hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow"><span class="dot"></span> Reyme Fintech · Digital finance</div>
+          <h1>Get paid faster. <span class="gradient-text">See every rupee clearly.</span></h1>
+          <p><strong>Reyme Fintech</strong> brings invoicing, payment links, UPI collections, reconciliation and credit control together. Money comes in sooner, your books stay accurate, and you always know your cash position.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="mailto:info@reyme.in?subject=Reyme%20Fintech%20Demo">Book a Fintech demo <span aria-hidden="true">→</span></a>
+            <a class="btn btn-secondary" href="#lifecycle">See how it works</a>
+          </div>
+          <div class="product-badge"><b>Reyme Fintech</b> For distributors, retailers &amp; service businesses</div>
+        </div>
+
+        <div class="hero-net" aria-label="Animation: customers pay through UPI, cards and bank transfers into Reyme Fintech, which reconciles payments into your accounts">
+          <div class="hero-net-top"><span>Reyme Fintech · Money flow</span><span class="live" style="color:#2D7FF9"><i style="background:#2D7FF9"></i> Live</span></div>
+          <svg viewBox="0 0 460 300">
+            <defs>
+              <path id="p1" d="M80 45 C 160 45, 160 150, 230 150"/><path id="p2" d="M80 115 C 160 115, 170 150, 230 150"/>
+              <path id="p3" d="M80 185 C 160 185, 170 150, 230 150"/><path id="p4" d="M80 255 C 160 255, 160 150, 230 150"/>
+              <path id="q1" d="M230 150 C 300 150, 310 90, 380 90"/><path id="q2" d="M230 150 C 300 150, 310 210, 380 210"/>
+            </defs>
+            <use href="#p1" class="route dash"/><use href="#p2" class="route dash"/><use href="#p3" class="route dash"/><use href="#p4" class="route dash"/>
+            <use href="#q1" class="route"/><use href="#q2" class="route"/>
+            <g>
+              <g><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion><circle r="9" fill="#fff" stroke="#2D7FF9" stroke-width="2"/><text y="4" text-anchor="middle" style="font:800 10px Inter,sans-serif;fill:#2D7FF9">₹</text></g>
+              <g><animateMotion dur="2.4s" begin=".6s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion><circle r="9" fill="#fff" stroke="#2D7FF9" stroke-width="2"/><text y="4" text-anchor="middle" style="font:800 10px Inter,sans-serif;fill:#2D7FF9">₹</text></g>
+              <g><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion><circle r="9" fill="#fff" stroke="#2D7FF9" stroke-width="2"/><text y="4" text-anchor="middle" style="font:800 10px Inter,sans-serif;fill:#2D7FF9">₹</text></g>
+              <g><animateMotion dur="2.4s" begin="1.8s" repeatCount="indefinite"><mpath href="#p4"/></animateMotion><circle r="9" fill="#fff" stroke="#2D7FF9" stroke-width="2"/><text y="4" text-anchor="middle" style="font:800 10px Inter,sans-serif;fill:#2D7FF9">₹</text></g>
+            </g>
+            <circle r="5" fill="#22B366"><animateMotion dur="2s" begin=".4s" repeatCount="indefinite"><mpath href="#q1"/></animateMotion></circle>
+            <circle r="5" fill="#F36812"><animateMotion dur="2s" begin="1.4s" repeatCount="indefinite"><mpath href="#q2"/></animateMotion></circle>
+            <g><rect class="n-box" x="10" y="29" width="72" height="32" rx="9"/><text class="n-title" x="46" y="49" text-anchor="middle" style="font-size:11px">UPI</text></g>
+            <g><rect class="n-box" x="10" y="99" width="72" height="32" rx="9"/><text class="n-title" x="46" y="119" text-anchor="middle" style="font-size:11px">Cards</text></g>
+            <g><rect class="n-box" x="10" y="169" width="72" height="32" rx="9"/><text class="n-title" x="46" y="189" text-anchor="middle" style="font-size:11px">Net banking</text></g>
+            <g><rect class="n-box" x="10" y="239" width="72" height="32" rx="9"/><text class="n-title" x="46" y="259" text-anchor="middle" style="font-size:11px">Payment link</text></g>
+            <circle class="hub-ring" cx="230" cy="150" r="48" stroke-width="2" style="stroke:#2D7FF9"/><circle class="hub-ring r2" cx="230" cy="150" r="48" stroke-width="2" style="stroke:#2D7FF9"/>
+            <g><rect class="n-box dark" x="174" y="120" width="112" height="60" rx="14"/><text class="n-title w" x="230" y="146" text-anchor="middle">Reyme Fintech</text><text class="n-sub w" x="230" y="162" text-anchor="middle" style="fill:#9CC2FF">Collect · Reconcile</text></g>
+            <g><rect class="n-box" x="370" y="68" width="82" height="44" rx="10" style="stroke:#22B366;stroke-width:2"/><text class="n-title" x="411" y="87" text-anchor="middle" style="font-size:11px">Bank account</text><text class="n-sub" x="411" y="101" text-anchor="middle">Settled ✓</text></g>
+            <g><rect class="n-box" x="370" y="188" width="82" height="44" rx="10"/><text class="n-title" x="411" y="207" text-anchor="middle" style="font-size:11px">Your books</text><text class="n-sub" x="411" y="221" text-anchor="middle">Auto-matched</text></g>
+          </svg>
+          <div class="legend" style="margin:4px 0 6px"><span><i style="background:#fff;border:2px solid #2D7FF9"></i>Customer payments</span><span><i style="background:#22B366"></i>Settlements</span><span><i style="background:#F36812"></i>Ledger entries</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust">Reyme Fintech moves money <strong>Invoice</strong> → <strong>Payment</strong> → <strong>Reconciled</strong></div>
+
+    <section class="flow" id="lifecycle">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="kicker">From invoice to reconciled, automatically</div>
+          <h2>Watch a payment complete its journey.</h2>
+          <p>Every invoice gets a payment link, every payment is matched to its invoice, and every entry lands in your books with no manual checking.</p>
+        </div>
+        <div class="flow-board reveal">
+          <div class="panel-head"><strong>Reyme Fintech · Payment lifecycle</strong><span class="sample">Demo data</span></div>
+          <div class="life" id="life">
+            <i class="prog" id="lifeProg"></i>
+            <div class="lstep"><div class="ic">🧾</div><strong>Invoice raised</strong><span>GST invoice created</span></div>
+            <div class="lstep"><div class="ic">🔗</div><strong>Link sent</strong><span>WhatsApp · SMS · email</span></div>
+            <div class="lstep"><div class="ic">📱</div><strong>Customer pays</strong><span>UPI, card or bank</span></div>
+            <div class="lstep"><div class="ic">✓</div><strong>Payment matched</strong><span>Auto-reconciled</span></div>
+            <div class="lstep"><div class="ic">📊</div><strong>Books updated</strong><span>Ledger &amp; reports</span></div>
+          </div>
+          <div class="invoice">
+            <span><b>INV-2049</b> · Green Mart</span><span style="font-weight:800">₹ 48,250</span>
+            <span style="color:#7D8694">Due in 7 days</span><span class="st" id="invSt">Unpaid</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="collections">
+      <div class="wrap rep-grid">
+        <div class="inv-panel reveal" aria-label="Animated live payment feed">
+          <div class="panel-head"><strong>Reyme Fintech · Collections today</strong><span class="sample">Demo data</span></div>
+          <div class="total-bar"><div><span>Collected today</span><br><b>₹<span id="tot">0</span></b></div><div style="text-align:right"><span>Payments</span><br><b id="cnt">0</b></div></div>
+          <div class="feed" id="feed" aria-live="polite"></div>
+        </div>
+        <div class="approach-copy reveal">
+          <div class="kicker">Collect faster</div>
+          <h2>Turn invoices into cash, sooner.</h2>
+          <p>Share a payment link the moment you raise an invoice. Customers pay in seconds with UPI, card or net banking, and Reyme Fintech sends polite automatic reminders to anyone who hasn't.</p>
+          <div class="points fin-points">
+            <div class="point"><div class="check">✓</div><div><strong>One-tap payment links</strong><span>On WhatsApp, SMS or email, right with the invoice.</span></div></div>
+            <div class="point"><div class="check">✓</div><div><strong>Automatic reminders</strong><span>Friendly nudges before and after the due date.</span></div></div>
+            <div class="point"><div class="check">✓</div><div><strong>Instant reconciliation</strong><span>Every payment is matched to its invoice automatically.</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="why" class="services">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="kicker">Why businesses switch</div>
+          <h2>Your money shouldn't be stuck in follow-ups.</h2>
+          <p>Late payments and manual reconciliation quietly drain cash and time. Reyme Fintech fixes both.</p>
+        </div>
+        <div class="compare reveal">
+          <div class="compare-card before" style="background:#fff">
+            <div class="kicker" style="color:#8A929D">The old way</div>
+            <h3>Chasing and checking</h3>
+            <ul>
+              <li><b>✕</b>Calling customers again and again for payment</li>
+              <li><b>✕</b>Matching bank statements to invoices by hand</li>
+              <li><b>✕</b>No clear view of who owes what, or for how long</li>
+              <li><b>✕</b>Cash flow surprises at the end of the month</li>
+              <li><b>✕</b>Credit given without knowing the risk</li>
+            </ul>
+          </div>
+          <div class="compare-card after">
+            <div class="panel-label" style="color:#9CC2FF">With Reyme Fintech</div>
+            <h3>Collected and in control</h3>
+            <ul>
+              <li><b style="background:#2D7FF933;color:#9CC2FF">✓</b>Payment links and automatic reminders do the chasing</li>
+              <li><b style="background:#2D7FF933;color:#9CC2FF">✓</b>Payments reconciled automatically</li>
+              <li><b style="background:#2D7FF933;color:#9CC2FF">✓</b>Live receivables and ageing for every customer</li>
+              <li><b style="background:#2D7FF933;color:#9CC2FF">✓</b>Real-time cash flow you can plan around</li>
+              <li><b style="background:#2D7FF933;color:#9CC2FF">✓</b>Credit limits based on real payment behaviour</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="modules">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="kicker">Inside Reyme Fintech</div>
+          <h2>Every money flow in one place.</h2>
+          <p>Connects with your CRM, ERP and bank, so finance stays in sync with the rest of the business.</p>
+        </div>
+        <div class="module-grid reveal">
+          <article class="service-card"><div class="service-icon" style="background:#EAF2FF;color:#2D7FF9"><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></div><h3>Payment Links &amp; UPI</h3><p>Collect through UPI, cards and net banking with one link.</p></article>
+          <article class="service-card"><div class="service-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></div><h3>Smart Invoicing</h3><p>GST-ready invoices with payment links built in.</p></article>
+          <article class="service-card"><div class="service-icon" style="background:#EAF2FF;color:#2D7FF9"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5M9 12l2 2 4-4"/></svg></div><h3>Auto Reconciliation</h3><p>Bank entries matched to invoices without manual checking.</p></article>
+          <article class="service-card"><div class="service-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Credit &amp; Collections</h3><p>Credit limits, ageing buckets and automatic reminders.</p></article>
+          <article class="service-card"><div class="service-icon" style="background:#EAF2FF;color:#2D7FF9"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></div><h3>Vendor Payouts</h3><p>Schedule and approve supplier payments in bulk.</p></article>
+          <article class="service-card"><div class="service-icon"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg></div><h3>Expense Management</h3><p>Capture bills, approve claims and track spending by team.</p></article>
+          <article class="service-card"><div class="service-icon" style="background:#EAF2FF;color:#2D7FF9"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-6"/></svg></div><h3>Cash Flow Dashboard</h3><p>Money in, money out and what's expected, all live.</p></article>
+          <article class="service-card"><div class="service-icon"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><h3>Secure by Design</h3><p>Role-based access, approval workflows and full audit trails.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="reports">
+      <div class="wrap rep-grid">
+        <div class="inv-panel reveal" aria-label="Sample Reyme Fintech reports">
+          <div class="panel-head"><strong>Reyme Fintech · Insights</strong><span class="sample">Demo data</span></div>
+          <div class="kpis">
+            <div class="kpi"><strong>₹<span class="count" data-to="62.8" data-dec="1">0</span>L</strong><span>Collected this month</span><div class="up">▲ vs last month</div></div>
+            <div class="kpi"><strong><span class="count" data-to="18">0</span> days</strong><span>Avg. time to collect</span><div class="up">▼ getting faster</div></div>
+            <div class="kpi"><strong><span class="count" data-to="74">0</span>%</strong><span>Paid via links</span><div class="up">▲ going digital</div></div>
+          </div>
+          <div class="tabs" role="tablist">
+            <button class="tab on" data-tab="age" role="tab">Receivables ageing</button>
+            <button class="tab" data-tab="mode" role="tab">Payment modes</button>
+            <button class="tab" data-tab="cash" role="tab">Cash flow</button>
+          </div>
+          <div id="chart"></div>
+          <div class="insight" id="insight"></div>
+        </div>
+        <div class="approach-copy reveal">
+          <div class="kicker">Financial clarity</div>
+          <h2>Know your cash position, any day.</h2>
+          <p>See who owes you, how long payments take and what's coming in next week. Plan purchases, payroll and growth with confidence.</p>
+          <div class="points fin-points">
+            <div class="point"><div class="check">✓</div><div><strong>Receivables ageing</strong><span>Overdue amounts by customer, at a glance.</span></div></div>
+            <div class="point"><div class="check">✓</div><div><strong>Cash flow forecast</strong><span>Expected inflows and outflows for the weeks ahead.</span></div></div>
+            <div class="point"><div class="check">✓</div><div><strong>One-click reports</strong><span>Collections, GST and ledger summaries, ready to share.</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="growth">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="kicker">How Reyme Fintech drives growth</div>
+          <h2>Faster cash. Lower risk.<br>Room to grow.</h2>
+        </div>
+        <div class="growth-grid reveal">
+          <div class="g-card"><div class="num" style="color:#2D7FF9">01 · COLLECT FASTER</div><h3>Shorter payment cycles</h3><p>Easy payment links and reminders bring money in sooner, so cash isn't stuck with customers.</p></div>
+          <div class="g-card"><div class="num" style="color:#2D7FF9">02 · REDUCE RISK</div><h3>Smarter credit decisions</h3><p>Real payment history guides credit limits, so you sell more without bad debt.</p></div>
+          <div class="g-card"><div class="num" style="color:#2D7FF9">03 · INVEST IN GROWTH</div><h3>Cash you can plan with</h3><p>Clear cash flow means confident decisions on stock, hiring and expansion.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="rollout">
+      <div class="wrap">
+        <div class="approach-panel rollout reveal">
+          <div class="panel-label">Going live with Reyme Fintech</div>
+          <h3>Set up around your business, not the other way round.</h3>
+          <div class="mini-stats"><div><strong>01</strong><b>Understand</b><span>We map how you invoice, collect, pay and reconcile today.</span></div><div><strong>02</strong><b>Configure</b><span>Payment links, reminders and credit rules are set up for your business.</span></div><div><strong>03</strong><b>Connect &amp; train</b><span>Bank and accounting are connected, and your finance team is trained.</span></div><div><strong>04</strong><b>Grow</b><span>Go live with ongoing support, and expand to payouts and more.</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="others" id="more">
+      <div class="wrap">
+        <div class="section-head reveal" style="margin-bottom:30px">
+          <div class="kicker">Works even better together</div>
+          <h2>Explore other Reyme solutions</h2>
+        </div>
+        <div class="others-grid reveal">
+          <a class="other" href="crm.html"><div class="service-icon"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M20 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><div><strong>CRM Solutions</strong><span>Reyme CRM · win and keep customers</span></div><em>→</em></a>
+          <a class="other" href="erp.html"><div class="service-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></div><div><strong>ERP Solutions</strong><span>Reyme Intellix · vendor to distribution</span></div><em>→</em></a>
+          <a class="other" href="ai.html"><div class="service-icon"><svg viewBox="0 0 24 24"><path d="M12 3 14.2 8.8 20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2L12 3Z"/></svg></div><div><strong>AI Solutions</strong><span>Reyme AI · forecasts, assistants, automation</span></div><em>→</em></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-inner">
+        <div>
+          <div class="kicker">See Reyme Fintech in action</div>
+          <h2>Ready to move your business forward?</h2>
+          <p>Book a free walkthrough of Reyme Fintech built around your own business.</p>
+        </div>
+        <a class="btn btn-primary" href="mailto:info@reyme.in?subject=Reyme%20Fintech%20Demo%20Request">Request a Reyme Fintech demo <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="footer-logo-badge" href="index.html" aria-label="Reyme Solutions home">
+        <svg viewBox="28 38 344 245" role="img" aria-label="Reyme Solutions Logo">
+          <use href="#reyme-logo"/>
+        </svg>
+      </a>
+      <div class="footer-right">
+        <a class="email" href="mailto:info@reyme.in">info@reyme.in</a>
+        <small>© <span id="year"></span> Reyme Solutions. All rights reserved.</small>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function countUp(el) {
+      if (el.dataset.done) return; el.dataset.done = 1;
+      var to = parseFloat(el.dataset.to), dec = +(el.dataset.dec || 0), t0 = null, dur = reduce ? 1 : 1400;
+      function f(t) { if (!t0) t0 = t; var p = Math.min(1, (t - t0) / dur); el.textContent = (to * (1 - Math.pow(1 - p, 3))).toLocaleString('en-IN', { minimumFractionDigits: dec, maximumFractionDigits: dec }); if (p < 1) requestAnimationFrame(f); }
+      requestAnimationFrame(f);
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        e.target.classList.add('in');
+        e.target.querySelectorAll('.count').forEach(countUp);
+        io.unobserve(e.target);
+      });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+    /* Generic tabbed bar chart: data = { key: { rows: [[label, value, display]], tip, dark } } */
+    function tabbedChart(chartId, insightId, tabSel, data) {
+      var chart = document.getElementById(chartId), insight = document.getElementById(insightId);
+      function show(k) {
+        var d = data[k], max = Math.max.apply(null, d.rows.map(function (r) { return r[1]; }));
+        chart.innerHTML = d.rows.map(function (r) {
+          return '<div class="chart-row"><div class="lbl">' + r[0] + '</div><div class="track"><div class="b' + (d.dark ? ' dark' : '') + '" data-w="' + (r[1] / max * 100) + '"></div></div><div class="val">' + r[2] + '</div></div>';
+        }).join('');
+        insight.innerHTML = d.tip;
+        requestAnimationFrame(function () { requestAnimationFrame(function () {
+          chart.querySelectorAll('.b').forEach(function (b) { b.style.width = b.dataset.w + '%'; });
+        }); });
+        document.querySelectorAll(tabSel).forEach(function (t) { t.classList.toggle('on', t.dataset.tab === k); });
+      }
+      document.querySelectorAll(tabSel).forEach(function (t) { t.addEventListener('click', function () { show(t.dataset.tab); }); });
+      show(Object.keys(data)[0]);
+    }
+
+    /* Payment lifecycle */
+    var ls = document.querySelectorAll('.lstep'), lp = document.getElementById('lifeProg'), st = document.getElementById('invSt'), li = 0;
+    var stText = ['Unpaid', 'Link sent', 'Paid', 'Reconciled', 'Reconciled'];
+    function lifeStep() {
+      ls.forEach(function (s, j) { s.classList.toggle('on', j === li); s.classList.toggle('done', j < li); });
+      lp.style.width = (li / 4 * 80) + '%';
+      st.textContent = stText[li]; st.className = 'st' + (li === 2 ? ' paid' : li > 2 ? ' rec' : '');
+      li = (li + 1) % 5;
+    }
+    lifeStep(); if (!reduce) setInterval(lifeStep, 1800);
+
+    /* Live collections feed (demo data) */
+    var payers = ['Green Mart', 'Sai Distributors', 'City Pharma', 'Royal Foods', 'Metro Retail', 'Om Electricals', 'Fresh Basket', 'Star Hardware'];
+    var modes = [['UPI', '#22B366'], ['Card', '#2D7FF9'], ['NEFT', '#232830'], ['Link', '#F36812']];
+    var feed = document.getElementById('feed'), tot = 0, cnt = 0, inv = 3120;
+    function addTx() {
+      var amt = (Math.floor(Math.random() * 60) + 4) * 500, m = modes[Math.floor(Math.random() * modes.length)], p = payers[Math.floor(Math.random() * payers.length)];
+      tot += amt; cnt++;
+      var el = document.createElement('div'); el.className = 'tx';
+      el.innerHTML = '<div class="m" style="background:' + m[1] + '">' + m[0] + '</div><div><strong>' + p + '</strong><small>INV-' + (inv++) + ' · just now · reconciled ✓</small></div><b>+₹' + amt.toLocaleString('en-IN') + '</b>';
+      feed.prepend(el); while (feed.children.length > 4) feed.lastChild.remove();
+      document.getElementById('tot').textContent = tot.toLocaleString('en-IN');
+      document.getElementById('cnt').textContent = cnt;
+    }
+    for (var k = 0; k < 3; k++) addTx();
+    if (!reduce) setInterval(addTx, 2200);
+
+    tabbedChart('chart', 'insight', '.tab', {
+      age: { rows: [['0–15 days', 18.4, '₹18.4L'], ['16–30 days', 9.6, '₹9.6L'], ['31–60 days', 4.1, '₹4.1L'], ['61–90 days', 1.8, '₹1.8L'], ['90+ days', 0.9, '₹0.9L']],
+        tip: '<b>Insight:</b> ₹2.7L is past 60 days across 6 customers. An automatic reminder series has been suggested.' },
+      mode: { dark: true, rows: [['UPI', 46, '46%'], ['Payment link', 28, '28%'], ['NEFT / RTGS', 17, '17%'], ['Card', 6, '6%'], ['Cheque / cash', 3, '3%']],
+        tip: '<b>Insight:</b> Digital payments now make up 97% of collections, so less time is spent depositing cheques.' },
+      cash: { rows: [['Week 1', 14.2, '₹14.2L'], ['Week 2', 17.8, '₹17.8L'], ['Week 3', 12.5, '₹12.5L'], ['Week 4 (forecast)', 18.3, '₹18.3L']],
+        tip: '<b>Insight:</b> Week 4 inflow is expected to be the highest, a good time to schedule vendor payouts.' }
+    });
+  </script>
+</body>
+</html>

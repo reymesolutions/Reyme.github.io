@@ -690,6 +690,21 @@
       *, *:before, *:after { animation: none !important; transition: none !important; }
       .reveal { opacity: 1; transform: none; }
     }
+
+    /* Other solutions strip */
+    .others { background: var(--paper); }
+    .others-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .other {
+      display: flex; gap: 16px; align-items: center; background: var(--white); border: 1px solid #EBE6E1;
+      border-radius: 16px; padding: 20px; transition: .25s;
+    }
+    .other:hover { transform: translateY(-4px); border-color: #F6C5A4; box-shadow: 0 14px 30px #1E242B0E; }
+    .other .service-icon { margin: 0; flex: 0 0 48px; }
+    .other strong { display: block; font-size: 15px; }
+    .other span { display: block; font-size: 12.5px; color: #6B7583; }
+    .other em { font-style: normal; margin-left: auto; color: var(--orange); font-weight: 800; transition: transform .2s; }
+    .other:hover em { transform: translateX(4px); }
+    @media (max-width: 900px) { .others-grid { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
@@ -1177,6 +1192,20 @@
             <div><strong>03</strong><b>Migrate &amp; train</b><span>Your existing data is moved in, and your team and reps get hands-on training.</span></div>
             <div><strong>04</strong><b>Grow</b><span>Go live with ongoing support, and add new modules as you scale.</span></div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="others" id="more">
+      <div class="wrap">
+        <div class="section-head reveal" style="margin-bottom:30px">
+          <div class="kicker">Works even better together</div>
+          <h2>Explore other Reyme solutions</h2>
+        </div>
+        <div class="others-grid reveal">
+          <a class="other" href="crm.html"><div class="service-icon"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M20 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><div><strong>CRM Solutions</strong><span>Reyme CRM · win and keep customers</span></div><em>→</em></a>
+          <a class="other" href="ai.html"><div class="service-icon"><svg viewBox="0 0 24 24"><path d="M12 3 14.2 8.8 20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2L12 3Z"/></svg></div><div><strong>AI Solutions</strong><span>Reyme AI · forecasts, assistants, automation</span></div><em>→</em></a>
+          <a class="other" href="fintech.html"><div class="service-icon"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/><path d="M6 15h4M15 15h3"/></svg></div><div><strong>Fintech Solutions</strong><span>Reyme Fintech · faster payments, clear cash</span></div><em>→</em></a>
         </div>
       </div>
     </section>
